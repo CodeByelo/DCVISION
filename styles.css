@@ -1182,7 +1182,7 @@ button,
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  background: var(--duly-black);
+  background: #3F4756;
   color: #FFFFFF;
   border-radius: var(--radius-lg);
   padding: 22px 26px;
@@ -1207,11 +1207,12 @@ button,
 .cashea-brand strong {
   display: block;
   font-size: 1rem;
+  color: #FFFFFF;
 }
 
 .cashea-brand span {
   font-size: 0.86rem;
-  color: #CBD5E1;
+  color: #F1F5F9;
 }
 
 .payment-pills {
@@ -2276,10 +2277,10 @@ details.faq-item[open]::details-content {
 
 /* ===== FOOTER ===== */
 .site-footer {
-  background: #121519;
-  color: #94A3B8;
+  background: #FFFFFF;
+  color: var(--ink);
   padding: 40px 0 calc(40px + env(safe-area-inset-bottom, 0px));
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-top: 1px solid var(--line);
 }
 
 .footer-inner {
@@ -2292,19 +2293,19 @@ details.faq-item[open]::details-content {
 }
 
 .footer-logo-white {
-  background: var(--duly-white);
-  padding: 8px 14px;
-  border-radius: var(--radius-sm);
+  background: transparent;
+  padding: 0;
   display: inline-block;
 }
 
 .footer-logo-white img {
-  height: 34px;
+  height: 36px;
   width: auto;
 }
 
 .footer-copy {
   margin: 10px 0 0;
+  color: var(--ink);
 }
 
 .footer-links {
@@ -2315,18 +2316,21 @@ details.faq-item[open]::details-content {
 
 .marcadeagua {
   font-family: var(--font-sans);
-  font-size: 24px;
-  color: rgba(13, 158, 20, 0.486);
+  font-size: 0.88rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: var(--dv-blue);
+  margin: 14px 0 0;
   text-align: center;
-  text-align-last: center;
 }
 
 .footer-links button {
   background: none;
   border: 0;
   padding: 0;
-  color: #CBD5E1;
+  color: var(--ink);
   font: inherit;
+  font-weight: 600;
   cursor: pointer;
   text-decoration: underline;
   touch-action: manipulation;

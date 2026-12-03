@@ -2,672 +2,1100 @@
 <html lang="es">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Doctor Visión - Tu Salud Visual en Toda Venezuela</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content" />
+  <title>Doctor Visión | Óptica y Jornadas Visuales en Venezuela — Con Duly</title>
   <meta name="description"
-    content="Óptica líder en Venezuela: exámenes visuales, lentes de calidad y jornadas gratuitas.">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="styles.css">
+    content="Especialidades Ópticas Doctor Visión C.A. en Valera (C.C. Caravaggio) y jornadas visuales en más de 10 estados de Venezuela. Inscripción gratuita; lentes completos desde $40." />
+  <meta name="theme-color" content="#F2F3F5" />
+  <link rel="icon" type="image/png" href="assets/site/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 
 <body>
-  <!-- Loading Screen -->
-  <div class="loading-screen" id="loadingScreen">
-    <div class="loader">
-      <div class="eye-icon">
-        <i class="fas fa-eye"></i>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-logo-link" aria-label="Doctor Visión Inicio">
+        <img src="assets/site/logo.png" alt="Especialidades Ópticas Doctor Visión C.A." class="brand-logo-img" />
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#duly">Conoce a Duly</a>
+        <a href="#proceso">Cómo funciona</a>
+        <a href="#jornadas">Jornadas 2026</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#patologias">Patologías</a>
+        <a href="#galeria">Galería</a>
+        <a href="#faq">Preguntas</a>
+        <a href="#inscripcion">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/584121266365" target="_blank" rel="noopener"
+          class="btn btn-outline header-wa-btn">WhatsApp</a>
+        <a href="#inscripcion" class="btn btn-primary header-cta-btn">Inscribirse gratis</a>
+        <button type="button" class="mobile-menu-btn" aria-label="Abrir menú"
+          onclick="document.getElementById('mobileMenuDialog').showModal()">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
       </div>
-      <div class="loader-text">Doctor Visión</div>
     </div>
-  </div>
+  </header>
 
-  <!-- Navbar -->
-  <nav class="navbar" id="navbar">
-    <div class="container">
-      <div class="nav-content">
-        <a href="#" class="logo">
-          <i class="fas fa-eye"></i>
-          <span>Doctor Visión</span>
-        </a>
+  <main id="inicio">
+    <!-- HERO: EL CONSULTORIO DE DULY -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy hero-stagger">
+          <div class="location-line">
+            <span class="duly-bars" aria-hidden="true"><span class="duly-bar-blue"></span><span
+                class="duly-bar-green"></span></span>
+            <span>C.C. Caravaggio, Valera · Jornadas en +10 estados</span>
+          </div>
 
-        <ul class="nav-menu" id="navMenu">
-          <li><a href="#inicio" class="nav-link active">Inicio</a></li>
-          <li><a href="#servicios" class="nav-link">Servicios</a></li>
-          <li><a href="#jornadas" class="nav-link">Jornadas</a></li>
-          <li><a href="#patologias" class="nav-link">Patologías</a></li>
-          <li><a href="#faq" class="nav-link">FAQ</a></li>
-          <li><a href="#contacto" class="nav-link">Contacto</a></li>
-        </ul>
+          <h1 class="hero-title">
+            Tu salud visual, en buenas manos en toda Venezuela.
+          </h1>
 
-        <div class="nav-actions">
-          <a href="https://wa.me/584121266365" class="btn-whatsapp" target="_blank">
-            <i class="fab fa-whatsapp"></i>
-            <span>Agendar</span>
-          </a>
-          <button class="mobile-toggle" id="mobileToggle">
-            <span></span>
-            <span></span>
-            <span></span>
+          <p class="hero-lead">
+            Exámenes computarizados, refracción objetiva y subjetiva, más de 700 monturas y jornadas visuales
+            itinerantes para comunidades, empresas e instituciones.
+          </p>
+
+          <div class="duly-speech">
+            <div class="duly-speech-mark" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </div>
+            <p>“¡Hola! Soy Duly. Respira: revisarte la vista dura entre 15 y 25 minutos y no duele. Yo te acompaño.”</p>
+          </div>
+
+          <div class="hero-ctas">
+            <a href="#inscripcion" class="btn btn-primary">Inscribirse gratis en jornada</a>
+            <a href="https://wa.me/584121266365" target="_blank" rel="noopener" class="btn btn-green">Agendar por
+              WhatsApp</a>
+            <a href="#jornadas" class="btn btn-outline">Ver fechas 2026</a>
+          </div>
+
+          <dl class="clinic-specs tabular" aria-label="Trayectoria de Doctor Visión">
+            <div class="spec-cell">
+              <dt>Clientes atendidos</dt>
+              <dd data-count="1000">1.000+</dd>
+            </div>
+            <div class="spec-cell">
+              <dt>Monturas disponibles</dt>
+              <dd data-count="700">700+</dd>
+            </div>
+            <div class="spec-cell">
+              <dt>Estados del país</dt>
+              <dd data-count="10">10+</dd>
+            </div>
+            <div class="spec-cell">
+              <dt>Jornadas visuales</dt>
+              <dd data-count="50">50+</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- ESTUDIO OPTOMÉTRICO INTERACTIVO DE DULY -->
+        <aside class="studio-instrument hero-card-enter" aria-label="Estudio optométrico interactivo de Duly">
+          <div class="studio-header">
+            <div class="studio-brand-meta">
+              <span class="duly-bars" aria-hidden="true"><span class="duly-bar-blue"></span><span
+                  class="duly-bar-green"></span></span>
+              <span class="studio-code tabular">CONSULTORIO · DULY 3D</span>
+            </div>
+
+            <div class="stage-mode-tabs" role="tablist" aria-label="Modo del consultorio">
+              <button type="button" id="tabStudioDuly" class="stage-tab" role="tab" aria-selected="true"
+                onclick="setStudioMode('duly', this)">Duly</button>
+              <button type="button" id="tabStudioSnellen" class="stage-tab" role="tab" aria-selected="false"
+                onclick="setStudioMode('snellen', this)">Cartilla Snellen</button>
+              <button type="button" id="tabStudioVideo" class="stage-tab" role="tab" aria-selected="false"
+                onclick="setStudioMode('video', this)">En consulta</button>
+            </div>
+          </div>
+
+          <div class="studio-viewport">
+            <img id="dulyHeroImg" src="assets/web/duly-pose-2.webp" fetchpriority="high"
+              alt="Duly saludando con una sonrisa y sus lentes azules" />
+
+            <video id="dulyHeroVideo" src="assets/duly/video/duly-exam-1.mp4" playsinline muted loop controls hidden
+              aria-label="Video de Duly examinando la vista"></video>
+
+            <div class="snellen-panel" id="snellenPanel" hidden>
+              <div class="snellen-top">
+                <span>CARTILLA SNELLEN · PRUEBA RÁPIDA</span>
+                <span class="snellen-rx tabular" id="snellenDiopterBadge">0.00 D · 20/20</span>
+              </div>
+
+              <div class="snellen-chart" id="snellenChart">
+                <div class="snellen-row r1">E</div>
+                <div class="snellen-row r2">F P</div>
+                <div class="snellen-row r3">T O Z</div>
+                <div class="snellen-row r4">L P E D · C.C. CARAVAGGIO</div>
+                <div class="snellen-row r5">P E C F D · DOCTOR VISIÓN</div>
+              </div>
+
+              <div class="snellen-dial-box">
+                <div class="snellen-slider-row">
+                  <label for="snellenDialInput">Simulador óptico de desenfoque</label>
+                  <input type="range" id="snellenDialInput" min="0" max="4" step="0.1" value="0"
+                    oninput="setSnellenBlur(this.value)" />
+                </div>
+                <div class="snellen-controls" role="group" aria-label="Simular condiciones visuales">
+                  <button type="button" class="snellen-btn" aria-pressed="true"
+                    onclick="setSnellen('normal', this)">20/20</button>
+                  <button type="button" class="snellen-btn" aria-pressed="false"
+                    onclick="setSnellen('miopia', this)">Miopía</button>
+                  <button type="button" class="snellen-btn" aria-pressed="false"
+                    onclick="setSnellen('astigmatismo', this)">Astigmatismo</button>
+                  <button type="button" class="snellen-btn" aria-pressed="false"
+                    onclick="setSnellen('presbicia', this)">Presbicia</button>
+                </div>
+                <p id="snellenNote" class="snellen-note">Visión 20/20: enfoque nítido a distancia y de cerca.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="duly-pose-strip" role="group" aria-label="Cambiar escena de Duly">
+            <button type="button" class="pose-chip" aria-pressed="true"
+              onclick="setDulyPose('saludo', this)">Saludo</button>
+            <button type="button" class="pose-chip" aria-pressed="false"
+              onclick="setDulyPose('montura', this)">Montura</button>
+            <button type="button" class="pose-chip" aria-pressed="false"
+              onclick="setDulyPose('oftalmo', this)">Oftalmoscopio</button>
+            <button type="button" class="pose-chip" aria-pressed="false"
+              onclick="setDulyPose('linterna', this)">Linterna</button>
+            <button type="button" class="pose-chip" aria-pressed="false"
+              onclick="setDulyPose('limpieza', this)">Cuidado</button>
+          </div>
+
+          <div class="studio-caption">
+            <span class="caption-indicator" aria-hidden="true"></span>
+            <span id="dulyHeroCaption">“¡Hola! Soy Duly. ¿Hace cuánto no te revisas la vista?”</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CONOCE A DULY Y PROPUESTA DE VALOR -->
+    <section id="duly" class="section section-charcoal">
+      <div class="container story-grid">
+        <div class="story-media-col">
+          <div class="media-frame">
+            <video id="storyVideo" src="assets/duly/video/duly-exam-2.mp4" data-autoplay="true"
+              poster="assets/web/duly-opto-4.webp" playsinline controls muted preload="metadata"
+              aria-label="Duly en consulta optométrica"></video>
+          </div>
+
+          <div class="video-switcher" role="group" aria-label="Cambiar video de consulta">
+            <button type="button" class="state-chip video-switch-btn" aria-pressed="true"
+              onclick="switchStoryVideo('assets/duly/video/duly-exam-2.mp4', 'Duly en revisión cercana con linterna y oftalmoscopio.', this)">
+              Revisión cercana
+            </button>
+            <button type="button" class="state-chip video-switch-btn" aria-pressed="false"
+              onclick="switchStoryVideo('assets/duly/video/duly-exam-1.mp4', 'Duly te da la bienvenida y revisa tu fórmula paso a paso.', this)">
+              Examen en consulta
+            </button>
+          </div>
+          <p id="storyVideoCaption" class="media-caption">Duly en revisión cercana con linterna y oftalmoscopio.</p>
+
+          <figure class="clinic-photo-pair">
+            <img src="assets/web/about.webp" loading="lazy" decoding="async"
+              alt="Especialista de Doctor Visión ajustando la montura de prueba durante una consulta real" />
+            <figcaption>Atención real en consulta: refracción objetiva y subjetiva sin prisas.</figcaption>
+          </figure>
+        </div>
+
+        <div class="story-copy">
+          <div class="section-kicker">
+            <span class="duly-bars" aria-hidden="true"><span class="duly-bar-blue"></span><span
+                class="duly-bar-green"></span></span>
+            <span>Nuestra esencia</span>
+          </div>
+          <h2>Que nadie deje de cuidar su vista por miedo o por olvido.</h2>
+          <p>
+            En <strong>Doctor Visión</strong> cuidamos tu salud visual con especialistas en optometría y oftalmología
+            que
+            acercan la atención profesional a cada comunidad de Venezuela.
+          </p>
+          <p>
+            Cuando <strong>Duley</strong> abrió la óptica en Valera, quiso que cada paciente se sintiera como en casa.
+            De ahí nace <strong>Duly</strong>: nuestro optometrista cercano que explica todo claro, sin tecnicismos y
+            sin presiones.
+          </p>
+
+          <ol class="pillars-ledger">
+            <li class="pillar-item">
+              <span class="pillar-index tabular">01</span>
+              <div>
+                <h3>Exámenes visuales personalizados</h3>
+                <p>Evaluaciones completas con examen computarizado, refracción objetiva y subjetiva para recomendar la
+                  mejor solución.</p>
+              </div>
+            </li>
+            <li class="pillar-item">
+              <span class="pillar-index tabular">02</span>
+              <div>
+                <h3>Lentes y monturas de calidad</h3>
+                <p>Más de 700 modelos modernos y cómodos con cristales de visión sencilla, bifocales y
+                  progresivos/multifocales.</p>
+              </div>
+            </li>
+            <li class="pillar-item">
+              <span class="pillar-index tabular">03</span>
+              <div>
+                <h3>Jornadas visuales en todo el país</h3>
+                <p>Atención especializada directa a comunidades, empresas e instituciones educativas en más de 10
+                  estados.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ASÍ FUNCIONA TU JORNADA (SECUENCIA 01-06) -->
+    <section id="proceso" class="section section-studio">
+      <div class="container">
+        <div class="section-head">
+          <h2>Así funciona tu jornada, paso a paso</h2>
+          <p>Sin letras pequeñas. Esto es exactamente lo que ocurre desde que reservas tu cupo hasta que recibes tus
+            lentes.</p>
+        </div>
+
+        <ol class="process-grid">
+          <li class="process-step">
+            <div class="step-head">
+              <span class="step-num tabular">01</span>
+              <span class="step-meta">Inscripción gratis</span>
+            </div>
+            <h3>Te inscribes en línea</h3>
+            <p>Reservas tu cupo sin costo desde esta web o por WhatsApp y recibes confirmación.</p>
+          </li>
+          <li class="process-step">
+            <div class="step-head">
+              <span class="step-num tabular">02</span>
+              <span class="step-meta">8:00 am – 6:00 pm</span>
+            </div>
+            <h3>Llegas y te atendemos</h3>
+            <p>Atención por orden de llegada con tu cédula. Si usas lentes de contacto, retíralos el día anterior.</p>
+          </li>
+          <li class="process-step">
+            <div class="step-head">
+              <span class="step-num tabular">03</span>
+              <span class="step-meta">15 a 25 minutos</span>
+            </div>
+            <h3>Examen computarizado</h3>
+            <p>Refracción objetiva y subjetiva, descarte de patologías del globo ocular y charla preventiva.</p>
+          </li>
+          <li class="process-step">
+            <div class="step-head">
+              <span class="step-num tabular">04</span>
+              <span class="step-meta">+700 monturas</span>
+            </div>
+            <h3>Eliges montura y cristales</h3>
+            <p>Visión sencilla, bifocales o progresivos. Con la compra de tus lentes, la consulta queda exonerada.</p>
+          </li>
+          <li class="process-step">
+            <div class="step-head">
+              <span class="step-num tabular">05</span>
+              <span class="step-meta">Desde $25 inicial</span>
+            </div>
+            <h3>Pagas tu inicial</h3>
+            <p>Efectivo, Pago Móvil, Zelle, transferencia, punto de venta o cuotas sin interés con Cashea (tasa BCV).
+            </p>
+          </li>
+          <li class="process-step">
+            <div class="step-head">
+              <span class="step-num tabular">06</span>
+              <span class="step-meta">3 a 7 días hábiles</span>
+            </div>
+            <h3>Recibes tus lentes</h3>
+            <p>Entrega completa con estuche, paño de microfibra y garantía en monturas y cristales.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- JORNADAS VISUALES 2026 -->
+    <section id="jornadas" class="section section-paper">
+      <div class="container">
+        <div class="section-head">
+          <h2>Jornadas visuales en toda Venezuela</h2>
+          <p>La inscripción previa es gratuita. En cada jornada disfrutas de examen computarizado, asesoría y lentes
+            completos todo incluido.</p>
+        </div>
+
+        <!-- 2 Jornadas Activas -->
+        <div class="active-jornadas-grid">
+          <article class="jornada-spotlight is-cobalt">
+            <div>
+              <span class="jornada-badge-live">Jornada activa · 30/11 – 01/12</span>
+              <h3>El Vigía, Mérida — Escuela Grupo Tovar</h3>
+              <p>Horario de atención: 8:00 am – 6:00 pm. Inscripción gratuita; servicio completo desde $40 con inicial
+                mínima de $25.</p>
+            </div>
+            <div>
+              <button type="button" class="btn btn-green"
+                onclick="selectJornadaAndScroll('El Vigía, Mérida — Escuela Grupo Tovar')">Inscribirme en El
+                Vigía</button>
+            </div>
+          </article>
+
+          <article class="jornada-spotlight is-charcoal">
+            <div>
+              <span class="jornada-badge-live">Jornada activa · 27/11 – 28/11</span>
+              <h3>Boconó, Trujillo — Trapiche de los Clavos</h3>
+              <p>Atención para toda la comunidad. Consulta exonerada con la compra de tus lentes; opciones con Cashea y
+                plan de apartado.</p>
+            </div>
+            <div>
+              <button type="button" class="btn btn-green"
+                onclick="selectJornadaAndScroll('Boconó, Trujillo — Trapiche de los Clavos')">Inscribirme en
+                Boconó</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Ledger de Condiciones Transparentes -->
+        <dl class="conditions-ledger">
+          <div class="cond-cell">
+            <dt>Inscripción 100% gratuita</dt>
+            <dd>Reservar tu cupo no tiene costo. Atendemos en jornadas de 8:00 am a 6:00 pm.</dd>
+          </div>
+          <div class="cond-cell">
+            <dt>Lentes desde $40 en jornadas</dt>
+            <dd>Incluye examen, montura, cristales, estuche y paño. (Sede Valera: visión sencilla desde $25, bifocales
+              $35, multifocales $40).</dd>
+          </div>
+          <div class="cond-cell">
+            <dt>Consulta exonerada</dt>
+            <dd>Con la compra de tus lentes, el costo del examen visual queda totalmente exonerado.</dd>
+          </div>
+          <div class="cond-cell">
+            <dt>Inicial mínima desde $25</dt>
+            <dd>O el porcentaje equivalente según tu nivel en Cashea. Precios anclados a tasa BCV del día.</dd>
+          </div>
+        </dl>
+
+        <!-- Cashea y Formas de Pago -->
+        <div class="cashea-row">
+          <div class="cashea-brand">
+            <img src="assets/site/cashea.png" alt="Logo Cashea" />
+            <div>
+              <strong>Cuotas sin intereses con Cashea y Plan de Apartado</strong>
+              <span>También puedes optar por nuestro plan de apartado personalizado (pago máximo en 30 días continuos;
+                entrega al completar el pago).</span>
+            </div>
+          </div>
+          <div class="payment-pills" aria-label="Formas de pago aceptadas">
+            <span>Punto de venta</span>
+            <span>Pago Móvil</span>
+            <span>Zelle</span>
+            <span>Efectivo</span>
+            <span>Transferencia bancaria</span>
+          </div>
+        </div>
+
+        <!-- Explorador Completo de las 27 Jornadas 2026 -->
+        <search class="jornadas-controls" aria-label="Filtrar jornadas 2026">
+          <div class="tabs-bar" role="group" aria-label="Filtrar por estatus">
+            <button type="button" class="filter-tab" aria-pressed="true" onclick="setStatusFilter('all', this)">Todas
+              (27)</button>
+            <button type="button" class="filter-tab" aria-pressed="false"
+              onclick="setStatusFilter('Activa', this)">Activas (2)</button>
+            <button type="button" class="filter-tab" aria-pressed="false"
+              onclick="setStatusFilter('Realizada', this)">Realizadas (25)</button>
+          </div>
+
+          <div class="state-chips" role="group" aria-label="Filtrar por estado">
+            <button type="button" class="state-chip" aria-pressed="true"
+              onclick="setStateFilter('all', this)">Todos</button>
+            <button type="button" class="state-chip" aria-pressed="false"
+              onclick="setStateFilter('Trujillo', this)">Trujillo</button>
+            <button type="button" class="state-chip" aria-pressed="false"
+              onclick="setStateFilter('Mérida', this)">Mérida</button>
+            <button type="button" class="state-chip" aria-pressed="false"
+              onclick="setStateFilter('Falcón', this)">Falcón</button>
+            <button type="button" class="state-chip" aria-pressed="false"
+              onclick="setStateFilter('Cojedes', this)">Cojedes</button>
+            <button type="button" class="state-chip" aria-pressed="false"
+              onclick="setStateFilter('Aragua', this)">Aragua</button>
+          </div>
+
+          <input type="search" id="jornadaSearchInput" class="search-box"
+            placeholder="Buscar ciudad, institución o fecha..." aria-label="Buscar jornada"
+            oninput="renderJornadasTable()" />
+        </search>
+
+        <div class="jornadas-table-wrap">
+          <table class="jornadas-table">
+            <thead>
+              <tr>
+                <th>Fechas (2026)</th>
+                <th>Jornada / Sede</th>
+                <th>Estado</th>
+                <th>Estatus</th>
+                <th>Acción</th>
+              </tr>
+            </thead>
+            <tbody id="jornadasTbody"></tbody>
+          </table>
+        </div>
+
+        <div class="table-more-wrap">
+          <button type="button" id="toggleMoreJornadasBtn" class="btn btn-outline" onclick="toggleShowAllJornadas()">Ver
+            las 27 jornadas de 2026</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE DE INSTITUCIONES -->
+    <section class="logos-band" aria-label="Instituciones y empresas atendidas">
+      <div class="logos-track">
+        <div class="logos-group">
+          <span>Comunidades</span><span>Turboven</span><span>ESSERCA</span><span>UNELLEZ</span>
+          <span>Ministerio de Ambiente</span><span>Zonas Educativas</span><span>Escuelas</span><span>Empresas</span>
+          <span>Comunidades</span><span>Turboven</span><span>ESSERCA</span><span>UNELLEZ</span>
+          <span>Ministerio de Ambiente</span><span>Zonas Educativas</span><span>Escuelas</span><span>Empresas</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS (BENTO ARQUITECTÓNICO) -->
+    <section id="servicios" class="section section-studio">
+      <div class="container">
+        <div class="section-head">
+          <h2>Servicios diseñados para tu bienestar visual</h2>
+          <p>Equipos computarizados, charlas preventivas y asesoría estética para niños, jóvenes, adultos y adultos
+            mayores.</p>
+        </div>
+
+        <div class="services-bento">
+          <article class="service-card is-featured">
+            <div class="service-icon-box" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <div>
+              <span class="service-tag">Programa nacional</span>
+              <h3>Jornadas visuales itinerantes</h3>
+              <p>Campañas en más de 10 estados con charlas educativas, diagnóstico computarizado y adquisición de lentes
+                completos para comunidades, empresas e instituciones.</p>
+            </div>
+            <a href="#jornadas" class="btn btn-green">Ver calendario 2026</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon-box" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </div>
+            <h3>Exámenes visuales personalizados</h3>
+            <p>Evaluación completa con examen computarizado, refracción objetiva y subjetiva y descarte de patologías
+              del globo ocular.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon-box" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="8" width="8" height="6" rx="2" />
+                <rect x="14" y="8" width="8" height="6" rx="2" />
+                <path d="M10 11h4" />
+              </svg>
+            </div>
+            <h3>Monturas y lentes oftálmicos</h3>
+            <p>Más de 700 modelos de monturas con cristales elaborados con tecnología de punta: visión sencilla,
+              bifocales y progresivos/multifocales.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon-box" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 16v-4" />
+                <path d="M12 8h.01" />
+              </svg>
+            </div>
+            <h3>Asesoría profesional</h3>
+            <p>Orientación personalizada para elegir la mejor solución visual y estética según tu estilo de vida, rostro
+              y
+              requerimientos médicos.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon-box" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9" />
+                <circle cx="12" cy="12" r="4" />
+              </svg>
+            </div>
+            <h3>Lentes de contacto</h3>
+            <p>Adaptación de lentes blandos y rígidos, con asesoría práctica sobre uso correcto, higiene y cuidado
+              seguro.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon-box" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+              </svg>
+            </div>
+            <h3>Salud visual infantil</h3>
+            <p>Detección temprana de problemas visuales en niños para acompañar su desarrollo académico, deportivo y
+              bienestar diario.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PATOLOGÍAS QUE ATENDEMOS (COMPARADOR ÓPTICO ARRASTRABLE 1:1) -->
+    <section id="patologias" class="section section-charcoal">
+      <div class="container">
+        <div class="section-head">
+          <h2>Patologías visuales que atendemos</h2>
+          <p>Arrastra el lente óptico sobre la fotografía para comparar la visión sin corrección frente a tu fórmula
+            Doctor Visión.</p>
+        </div>
+
+        <div class="pathology-box">
+          <div class="path-tabs" role="tablist" aria-label="Seleccionar patología">
+            <button type="button" class="path-tab" role="tab" aria-selected="true"
+              onclick="selectPathology('miopia', this)">
+              <span>Miopía</span>
+              <span class="tab-code tabular">− SPH</span>
+            </button>
+            <button type="button" class="path-tab" role="tab" aria-selected="false"
+              onclick="selectPathology('hipermetropia', this)">
+              <span>Hipermetropía</span>
+              <span class="tab-code tabular">+ SPH</span>
+            </button>
+            <button type="button" class="path-tab" role="tab" aria-selected="false"
+              onclick="selectPathology('astigmatismo', this)">
+              <span>Astigmatismo</span>
+              <span class="tab-code tabular">CYL / AXIS</span>
+            </button>
+            <button type="button" class="path-tab" role="tab" aria-selected="false"
+              onclick="selectPathology('presbicia', this)">
+              <span>Presbicia</span>
+              <span class="tab-code tabular">+ ADD</span>
+            </button>
+            <button type="button" class="path-tab" role="tab" aria-selected="false"
+              onclick="selectPathology('otras', this)">
+              <span>Otras condiciones</span>
+              <span class="tab-code tabular">DX</span>
+            </button>
+          </div>
+
+          <div class="path-stage">
+            <div class="lens-comparator" id="lensComparator" style="--split: 52;">
+              <img id="pathImgBlur" class="lens-img-blur mode-miopia" src="assets/web/path-myopia.webp"
+                alt="Simulación de miopía sin lentes" loading="lazy" decoding="async" />
+              <img id="pathImgSharp" class="lens-img-sharp" src="assets/web/path-myopia.webp"
+                alt="Miopía corregida con lentes Doctor Visión" loading="lazy" decoding="async" />
+
+              <span class="lens-pill left">Sin corrección</span>
+              <span class="lens-pill right">Con lentes Doctor Visión</span>
+
+              <div class="lens-divider" id="lensDivider" aria-hidden="true">
+                <span class="lens-handle">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                    <path d="M15 18l-6-6 6-6" />
+                  </svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                    <path d="M9 18l6-6-6-6" />
+                  </svg>
+                </span>
+              </div>
+
+              <input type="range" id="lensRange" class="lens-range-input" min="0" max="100" value="52"
+                aria-label="Comparar visión sin corrección y con lentes Doctor Visión" />
+            </div>
+
+            <div class="path-copy">
+              <span class="path-rx-tag tabular" id="pathRxTag">Defecto refractivo · Visión lejana</span>
+              <h3 id="pathTitle">Miopía</h3>
+              <p id="pathSummary" class="path-summary">Dificultad para ver objetos lejanos</p>
+              <p id="pathDesc" class="path-desc">Una de las patologías más comunes. Ofrecemos lentes correctivos y
+                tratamientos personalizados para mejorar tu visión a distancia con nitidez.</p>
+
+              <div class="path-actions">
+                <a href="#inscripcion" class="btn btn-green">Evaluar mi vista</a>
+                <button type="button" class="btn btn-outline-light" id="visionSimBtn" onclick="toggleVisionSim()">Ver
+                  sin lentes (100%)</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA REAL E INSTITUCIONES -->
+    <section id="galeria" class="section section-paper">
+      <div class="container">
+        <div class="section-head">
+          <h2>Así vivimos nuestras jornadas visuales</h2>
+          <p>Fotografías reales de nuestras atenciones en comunidades, empresas e instituciones educativas. Selecciona
+            cualquier imagen para ampliarla.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <button type="button" class="gallery-btn is-lead" onclick="openGalleryModal(0)">
+            <img src="assets/web/gallery-1.webp" loading="lazy" decoding="async"
+              alt="Atención optométrica en jornada comunitaria" />
+            <span class="gallery-cap">Atención optométrica comunitaria</span>
+          </button>
+          <button type="button" class="gallery-btn" onclick="openGalleryModal(1)">
+            <img src="assets/web/gallery-2.webp" loading="lazy" decoding="async"
+              alt="Evaluación visual personalizada" />
+            <span class="gallery-cap">Evaluación visual personalizada</span>
+          </button>
+          <button type="button" class="gallery-btn" onclick="openGalleryModal(2)">
+            <img src="assets/web/gallery-3.webp" loading="lazy" decoding="async"
+              alt="Selección de monturas con asesoría" />
+            <span class="gallery-cap">Selección de monturas</span>
+          </button>
+          <button type="button" class="gallery-btn" onclick="openGalleryModal(3)">
+            <img src="assets/web/gallery-4.webp" loading="lazy" decoding="async"
+              alt="Equipo de Doctor Visión en jornada" />
+            <span class="gallery-cap">Equipo Doctor Visión</span>
+          </button>
+          <button type="button" class="gallery-btn" onclick="openGalleryModal(4)">
+            <img src="assets/web/gallery-5.webp" loading="lazy" decoding="async" alt="Atención integral a pacientes" />
+            <span class="gallery-cap">Atención integral</span>
+          </button>
+          <button type="button" class="gallery-btn is-wide" onclick="openGalleryModal(5)">
+            <img src="assets/web/gallery-6.webp" loading="lazy" decoding="async" alt="Examen computarizado en campo" />
+            <span class="gallery-cap">Examen computarizado en campo</span>
+          </button>
+          <button type="button" class="gallery-btn" onclick="openGalleryModal(6)">
+            <img src="assets/web/gallery-7.webp" loading="lazy" decoding="async"
+              alt="Variedad de más de 700 monturas" />
+            <span class="gallery-cap">Más de 700 monturas</span>
+          </button>
+          <button type="button" class="gallery-btn" onclick="openGalleryModal(7)">
+            <img src="assets/web/jornada-valera.webp" loading="lazy" decoding="async"
+              alt="Centro de Valera donde queda el C.C. Caravaggio" />
+            <span class="gallery-cap">Sede Valera · C.C. Caravaggio</span>
+          </button>
+          <button type="button" class="gallery-btn" onclick="openGalleryModal(8)">
+            <img src="assets/web/hero-bg.webp" loading="lazy" decoding="async"
+              alt="Detalle óptico de cristales y montura graduada" />
+            <span class="gallery-cap">Precisión en cristales</span>
           </button>
         </div>
-      </div>
-    </div>
-  </nav>
 
-  <!-- Hero Section -->
-  <section class="hero" id="inicio">
-    <div class="hero-bg">
-      <div class="hero-gradient"></div>
-      <div class="hero-particles" id="particles"></div>
-    </div>
-
-    <div class="container">
-      <div class="hero-content">
-        <div class="hero-badge">
-          <i class="fas fa-star"></i>
-          <span>Más de 1,000 clientes atendidos</span>
-        </div>
-
-        <h1 class="hero-title">
-          <span class="title-line">Tu Salud Visual</span>
-          <span class="title-line highlight">Nuestra Prioridad</span>
-        </h1>
-
-        <p class="hero-description">
-          Exámenes computarizados, monturas de alta calidad y jornadas visuales en toda Venezuela.
-          Tecnología de punta al servicio de tu visión.
-        </p>
-
-        <div class="hero-cta">
-          <a href="#jornadas" class="btn-primary">
-            <span>Ver Jornadas Activas</span>
-            <i class="fas fa-arrow-right"></i>
-          </a>
-          <a href="#servicios" class="btn-secondary">
-            <i class="fas fa-play-circle"></i>
-            <span>Conoce Nuestros Servicios</span>
-          </a>
-        </div>
-
-        <div class="hero-stats">
-          <div class="stat-item">
-            <div class="stat-number" data-target="1000">0</div>
-            <div class="stat-label">Clientes Atendidos</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-number" data-target="700">0</div>
-            <div class="stat-label">Monturas Disponibles</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-number" data-target="10">0</div>
-            <div class="stat-label">Estados Atendidos</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-number" data-target="50">0</div>
-            <div class="stat-label">Jornadas Realizadas</div>
-          </div>
+        <div class="orgs-strip" aria-label="Público objetivo e instituciones atendidas">
+          <strong>Atendemos a:</strong>
+          <span class="org-pill">Comunidades</span>
+          <span class="org-pill">Turboven</span>
+          <span class="org-pill">ESSERCA</span>
+          <span class="org-pill">UNELLEZ</span>
+          <span class="org-pill">Ministerio de Ambiente</span>
+          <span class="org-pill">Zonas Educativas</span>
+          <span class="org-pill">Escuelas y Organizaciones</span>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div class="scroll-indicator">
-      <div class="mouse">
-        <div class="wheel"></div>
-      </div>
-      <div class="scroll-text">Scroll</div>
-    </div>
-  </section>
-
-  <!-- Servicios Section -->
-  <section class="servicios" id="servicios">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-badge">
-          <i class="fas fa-briefcase-medical"></i>
-          <span>Nuestros Servicios</span>
-        </div>
-        <h2 class="section-title">Soluciones Visuales <span class="highlight">Completas</span></h2>
-        <p class="section-subtitle">
-          Ofrecemos atención integral para el cuidado de tu salud visual con tecnología de última generación
-        </p>
-      </div>
-
-      <div class="servicios-grid">
-        <div class="servicio-card">
-          <div class="servicio-icon">
-            <i class="fas fa-eye"></i>
-          </div>
-          <h3>Exámenes Visuales Personalizados</h3>
-          <p>Evaluación completa con equipos especializados para detectar problemas visuales y prevenir enfermedades
-            oculares.</p>
-          <div class="servicio-link">
-            <span>Más información</span>
-            <i class="fas fa-arrow-right"></i>
-          </div>
+    <!-- TESTIMONIOS Y EQUIPO -->
+    <section id="testimonios" class="section section-studio">
+      <div class="container">
+        <div class="section-head">
+          <h2>Lo que dicen quienes ya ven mejor</h2>
+          <p>Pacientes atendidos en nuestra sede de Valera y en las jornadas itinerantes por Venezuela.</p>
         </div>
 
-        <div class="servicio-card featured">
-          <div class="servicio-badge">Popular</div>
-          <div class="servicio-icon">
-            <i class="fas fa-glasses"></i>
-          </div>
-          <h3>Monturas y Lentes Oftálmicos</h3>
-          <p>Más de 700 modelos de monturas con lentes de alta calidad. Cristales de visión sencilla, bifocales y
-            progresivos.</p>
-          <div class="servicio-link">
-            <span>Ver catálogo</span>
-            <i class="fas fa-arrow-right"></i>
-          </div>
+        <div class="testi-grid">
+          <figure class="testi-quote">
+            <blockquote>“Llegué con dolor de cabeza constante y salí con mi fórmula y mis lentes. El examen no dolió
+              nada.”</blockquote>
+            <figcaption><span class="testi-avatar" aria-hidden="true">M</span><span>María G. · Boconó, Trujillo</span>
+            </figcaption>
+          </figure>
+          <figure class="testi-quote">
+            <blockquote>“La jornada llegó hasta mi comunidad. Con Cashea pagué por partes y me entregaron todo
+              completo.”</blockquote>
+            <figcaption><span class="testi-avatar" aria-hidden="true">J</span><span>Jesús R. · El Vigía, Mérida</span>
+            </figcaption>
+          </figure>
+          <figure class="testi-quote">
+            <blockquote>“A mi hijo le detectaron astigmatismo a tiempo. Su rendimiento en la escuela mejoró muchísimo.”
+            </blockquote>
+            <figcaption><span class="testi-avatar" aria-hidden="true">A</span><span>Ana P. · San Carlos, Cojedes</span>
+            </figcaption>
+          </figure>
         </div>
 
-        <div class="servicio-card">
-          <div class="servicio-icon">
-            <i class="fas fa-user-md"></i>
+        <div id="equipo" class="team-band">
+          <div class="team-band-head">
+            <h3>Equipo clínico y anfitrión</h3>
+            <p>Especialistas en optometría y oftalmología junto a Duly.</p>
           </div>
-          <h3>Asesoría Profesional</h3>
-          <p>Orientación para elegir la mejor solución visual y estética según estilo de vida y requerimientos médicos.
-          </p>
-          <div class="servicio-link">
-            <span>Agendar cita</span>
-            <i class="fas fa-arrow-right"></i>
-          </div>
-        </div>
-
-        <div class="servicio-card">
-          <div class="servicio-icon">
-            <i class="fas fa-map-marker-alt"></i>
-          </div>
-          <h3>Jornadas Visuales</h3>
-          <p>Campañas de salud visual en más de 10 estados, con diagnóstico y venta de lentes a comunidades.</p>
-          <div class="servicio-link">
-            <span>Ver jornadas</span>
-            <i class="fas fa-arrow-right"></i>
-          </div>
-        </div>
-
-        <div class="servicio-card">
-          <div class="servicio-icon">
-            <i class="fas fa-circle-notch"></i>
-          </div>
-          <h3>Lentes de Contacto</h3>
-          <p>Adaptación de lentes blandos y rígidos, con asesoría de uso correcto y seguro.</p>
-          <div class="servicio-link">
-            <span>Conocer más</span>
-            <i class="fas fa-arrow-right"></i>
-          </div>
-        </div>
-
-        <div class="servicio-card">
-          <div class="servicio-icon">
-            <i class="fas fa-child"></i>
-          </div>
-          <h3>Salud Visual Infantil</h3>
-          <p>Detección temprana de problemas visuales en niños para apoyar su desarrollo académico y personal.</p>
-          <div class="servicio-link">
-            <span>Información</span>
-            <i class="fas fa-arrow-right"></i>
+          <div class="team-grid">
+            <article class="team-card">
+              <div class="team-duly-badge">
+                <img src="assets/web/duly-2d.webp" loading="lazy" decoding="async"
+                  alt="Ilustración oficial 2D de Duly" />
+              </div>
+              <h4>Duly</h4>
+              <p>Anfitrión oficial · Orientación cercana y acompañamiento sin miedos</p>
+            </article>
+            <article class="team-card">
+              <div class="team-avatar" style="--a: var(--dv-blue);">OP</div>
+              <h4>Optometrista de sede</h4>
+              <p>Examen computarizado, refracción objetiva y subjetiva en Valera y jornadas</p>
+            </article>
+            <article class="team-card">
+              <div class="team-avatar" style="--a: var(--dv-green); color: var(--duly-black);">OF</div>
+              <h4>Oftalmólogo colaborador</h4>
+              <p>Descarte preventivo de patologías del globo ocular para niños y adultos</p>
+            </article>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Jornadas Section -->
-  <section class="jornadas" id="jornadas">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-badge">
-          <i class="fas fa-calendar-alt"></i>
-          <span>Jornadas Visuales</span>
-        </div>
-        <h2 class="section-title">Llevamos tu Salud Visual <span class="highlight">A Toda Venezuela</span></h2>
-        <p class="section-subtitle">
-          Jornadas itinerantes con atención especializada en tu comunidad
-        </p>
-      </div>
-
-      <div class="jornadas-info">
-        <div class="info-card">
-          <div class="info-icon">
-            <i class="fas fa-hand-holding-heart"></i>
-          </div>
-          <h3>Inscripción Gratuita</h3>
-          <p>Regístrate sin costo y asegura tu lugar en la jornada más cercana</p>
+    <!-- PREGUNTAS FRECUENTES (7 REALES) -->
+    <section id="faq" class="section section-paper">
+      <div class="container">
+        <div class="section-head">
+          <h2>Preguntas frecuentes</h2>
+          <p>Respuestas claras sobre citas, tiempos de entrega, edades de atención y garantía.</p>
         </div>
 
-        <div class="info-card">
-          <div class="info-icon">
-            <i class="fas fa-tag"></i>
-          </div>
-          <h3>Desde 40$ Todo Incluido</h3>
-          <p>Montura + cristales + estuche + paño. Precio anclado a tasa BCV</p>
-        </div>
+        <div class="faq-layout">
+          <aside class="duly-faq-card">
+            <div class="duly-faq-frame">
+              <img src="assets/web/duly-expr-2.webp" loading="lazy" decoding="async"
+                alt="Duly con expresión pensativa respondiendo preguntas frecuentes" />
+            </div>
+            <div class="duly-bars" aria-hidden="true"><span class="duly-bar-blue"></span><span
+                class="duly-bar-green"></span></div>
+            <p>“Duly sabe mucho, pero nunca te hace sentir que sabes poco. Si tienes otra duda, escríbenos directo por
+              WhatsApp.”</p>
+          </aside>
 
-        <div class="info-card">
-          <div class="info-icon">
-            <i class="fas fa-credit-card"></i>
-          </div>
-          <h3>Múltiples Formas de Pago</h3>
-          <p>Punto de venta, Pago Móvil, Zelle, Efectivo, Transferencia y Cashea</p>
-        </div>
-      </div>
-
-      <div class="jornadas-grid">
-        <div class="jornada-card active">
-          <div class="jornada-status">
-            <span class="status-dot"></span>
-            Activa
-          </div>
-          <div class="jornada-date">
-            <i class="fas fa-calendar"></i>
-            30 Nov - 01 Dic 2026
-          </div>
-          <h3>El Vigía, Mérida</h3>
-          <p class="jornada-location">
-            <i class="fas fa-map-marker-alt"></i>
-            Escuela Grupo Tovar
-          </p>
-          <div class="jornada-actions">
-            <a href="#inscripcion" class="btn-inscribirse">Inscribirme</a>
-            <a href="#" class="btn-info">Ver detalles</a>
-          </div>
-        </div>
-
-        <div class="jornada-card active">
-          <div class="jornada-status">
-            <span class="status-dot"></span>
-            Activa
-          </div>
-          <div class="jornada-date">
-            <i class="fas fa-calendar"></i>
-            27 - 28 Nov 2026
-          </div>
-          <h3>Boconó, Trujillo</h3>
-          <p class="jornada-location">
-            <i class="fas fa-map-marker-alt"></i>
-            Trapiche de los Clavos
-          </p>
-          <div class="jornada-actions">
-            <a href="#inscripcion" class="btn-inscribirse">Inscribirme</a>
-            <a href="#" class="btn-info">Ver detalles</a>
-          </div>
-        </div>
-
-        <div class="jornada-card completed">
-          <div class="jornada-status completed">
-            <i class="fas fa-check-circle"></i>
-            Realizada
-          </div>
-          <div class="jornada-date">
-            <i class="fas fa-calendar"></i>
-            22 Nov 2026
-          </div>
-          <h3>Punto Fijo, Falcón</h3>
-          <p class="jornada-location">
-            <i class="fas fa-map-marker-alt"></i>
-            Jornada completada
-          </p>
-          <div class="jornada-actions">
-            <span class="btn-completed">Finalizada</span>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>¿Necesito cita previa? <span aria-hidden="true">+</span></summary>
+              <p>Recomendamos agendar con antelación para atención sin esperas en nuestra sede de Valera; en jornadas se
+                atiende por orden de llegada.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿Cuánto tarda un examen? <span aria-hidden="true">+</span></summary>
+              <p>Entre 15 y 25 minutos.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿Tienen variedad de monturas? <span aria-hidden="true">+</span></summary>
+              <p>Sí, más de 700 modelos para todas las edades, estilos y presupuestos.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿En qué estados trabajan? <span aria-hidden="true">+</span></summary>
+              <p>En más de 10 estados de Venezuela, con jornadas visibles en Trujillo, Mérida, Falcón, Cojedes y Aragua
+                durante 2026.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿En cuánto tiempo entregan los lentes? <span aria-hidden="true">+</span></summary>
+              <p>Entre 3 y 7 días hábiles según la fórmula; casos especiales (o pedidos Cashea) pueden tardar entre 1 y
+                10 días hábiles.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿Atienden niños y adultos mayores? <span aria-hidden="true">+</span></summary>
+              <p>Sí, atendemos pacientes de todas las edades.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿Ofrecen garantía? <span aria-hidden="true">+</span></summary>
+              <p>Sí, ofrecemos garantía en monturas y cristales.</p>
+            </details>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Formulario de Inscripción -->
-  <section class="inscripcion" id="inscripcion">
-    <div class="container">
-      <div class="inscripcion-content">
-        <div class="inscripcion-info">
-          <div class="section-badge">
-            <i class="fas fa-user-plus"></i>
-            <span>Inscripción</span>
-          </div>
-          <h2 class="section-title">Reserva tu <span class="highlight">Cupo</span></h2>
-          <p>Completa el formulario y te contactaremos para confirmar tu asistencia.</p>
+    <!-- INSCRIPCIÓN COMPLETA Y CONTACTO -->
+    <section id="inscripcion" class="section section-charcoal">
+      <div class="container reg-section-grid">
+        <div class="form-card">
+          <div class="duly-bars" aria-hidden="true"><span class="duly-bar-blue"></span><span
+              class="duly-bar-green"></span></div>
+          <h2>Inscripción gratuita o cita</h2>
+          <p class="form-intro">Completa tus datos clínicos previos para agilizar tu atención en sede o en jornada.</p>
 
-          <div class="inscripcion-benefits">
-            <div class="benefit-item">
-              <i class="fas fa-check-circle"></i>
-              <span>Examen computarizado completo</span>
-            </div>
-            <div class="benefit-item">
-              <i class="fas fa-check-circle"></i>
-              <span>Refracción objetiva y subjetiva</span>
-            </div>
-            <div class="benefit-item">
-              <i class="fas fa-check-circle"></i>
-              <span>Descarte de patologías oculares</span>
-            </div>
-            <div class="benefit-item">
-              <i class="fas fa-check-circle"></i>
-              <span>Asesoría personalizada</span>
-            </div>
-          </div>
-        </div>
+          <form id="regForm">
+            <div class="form-grid">
+              <div class="field col-span-2">
+                <label for="regJornada">Jornada o Sede</label>
+                <select id="regJornada" name="jornada" required>
+                  <option value="El Vigía, Mérida — Escuela Grupo Tovar (30/11 – 01/12)">El Vigía, Mérida —
+                    Escuela Grupo Tovar (30/11 – 01/12 · Activa)</option>
+                  <option value="Boconó, Trujillo — Trapiche de los Clavos (27/11 – 28/11)">Boconó, Trujillo —
+                    Trapiche de los Clavos (27/11 – 28/11 · Activa)</option>
+                  <option value="Sede Principal Valera — C.C. Caravaggio, Local 7">Sede Principal Valera — C.C.
+                    Caravaggio, Local 7</option>
+                  <option value="Solicitar jornada para mi empresa o comunidad">Solicitar jornada para mi
+                    empresa o comunidad</option>
+                </select>
+              </div>
 
-        <form class="inscripcion-form" id="inscripcionForm">
-          <div class="form-grid">
-            <div class="form-group">
-              <label for="nombre">Nombre *</label>
-              <input type="text" id="nombre" name="nombre" required>
-            </div>
+              <div class="field">
+                <label for="regNombre">Nombre</label>
+                <input type="text" id="regNombre" name="nombre" required autocomplete="given-name" enterkeyhint="next"
+                  data-error="errNombre" />
+                <div id="errNombre" class="error-msg">Ingresa tu nombre.</div>
+              </div>
 
-            <div class="form-group">
-              <label for="apellido">Apellido *</label>
-              <input type="text" id="apellido" name="apellido" required>
-            </div>
+              <div class="field">
+                <label for="regApellido">Apellido</label>
+                <input type="text" id="regApellido" name="apellido" required autocomplete="family-name"
+                  enterkeyhint="next" data-error="errApellido" />
+                <div id="errApellido" class="error-msg">Ingresa tu apellido.</div>
+              </div>
 
-            <div class="form-group">
-              <label for="cedula">Cédula *</label>
-              <input type="text" id="cedula" name="cedula" required>
-            </div>
+              <div class="field">
+                <label for="regCedula">Cédula</label>
+                <input type="text" id="regCedula" name="cedula" required pattern="[VvEe]?[- ]?[0-9]{6,10}"
+                  autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next"
+                  data-error="errCedula" />
+                <div id="errCedula" class="error-msg">Ingresa una cédula válida (ej. 20123456).</div>
+              </div>
 
-            <div class="form-group">
-              <label for="telefono">Teléfono *</label>
-              <input type="tel" id="telefono" name="telefono" required>
-            </div>
+              <div class="field">
+                <label for="regTelefono">Teléfono / WhatsApp</label>
+                <span id="hintTel" class="hint">Ejemplo: 0412-1266365</span>
+                <input type="tel" id="regTelefono" name="telefono" required autocomplete="tel"
+                  pattern="[0-9+\-\s()]{7,}" enterkeyhint="next" aria-describedby="hintTel" data-error="errTel" />
+                <div id="errTel" class="error-msg">Ingresa un número de teléfono válido.</div>
+              </div>
 
-            <div class="form-group">
-              <label for="sexo">Sexo *</label>
-              <select id="sexo" name="sexo" required>
-                <option value="">Seleccionar</option>
-                <option value="masculino">Masculino</option>
-                <option value="femenino">Femenino</option>
-              </select>
-            </div>
+              <div class="field">
+                <label for="regSexo">Sexo</label>
+                <select id="regSexo" name="sexo" required>
+                  <option value="">Selecciona</option>
+                  <option>Femenino</option>
+                  <option>Masculino</option>
+                </select>
+              </div>
 
-            <div class="form-group">
-              <label for="edad">Edad *</label>
-              <input type="number" id="edad" name="edad" min="1" max="120" required>
-            </div>
+              <div class="field">
+                <label for="regEdad">Edad</label>
+                <input type="number" id="regEdad" name="edad" min="1" max="120" inputmode="numeric" required
+                  enterkeyhint="next" data-error="errEdad" />
+                <div id="errEdad" class="error-msg">Indica tu edad (1 a 120).</div>
+              </div>
 
-            <div class="form-group full-width">
-              <label for="domicilio">Domicilio *</label>
-              <input type="text" id="domicilio" name="domicilio" required>
-            </div>
+              <div class="field">
+                <label for="regDomicilio">Domicilio / Ciudad</label>
+                <input type="text" id="regDomicilio" name="domicilio" required autocomplete="address-level2"
+                  enterkeyhint="next" data-error="errDomicilio" />
+                <div id="errDomicilio" class="error-msg">Indica tu dirección o ciudad.</div>
+              </div>
 
-            <div class="form-group full-width">
-              <label for="correo">Correo Electrónico *</label>
-              <input type="email" id="correo" name="correo" required>
-            </div>
+              <div class="field">
+                <label for="regCorreo">Correo electrónico</label>
+                <input type="email" id="regCorreo" name="correo" required autocomplete="email" inputmode="email"
+                  autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next"
+                  data-error="errCorreo" />
+                <div id="errCorreo" class="error-msg">Ingresa un correo con formato usuario@dominio.com.</div>
+              </div>
 
-            <div class="form-group full-width">
-              <label>¿Asistirás a la jornada?</label>
-              <div class="radio-group">
-                <label class="radio-label">
-                  <input type="radio" name="asistencia" value="si" required>
-                  <span>Sí, asistiré</span>
-                </label>
-                <label class="radio-label">
-                  <input type="radio" name="asistencia" value="no">
-                  <span>No podré asistir</span>
-                </label>
+              <div class="field">
+                <label for="regBorrosa">¿Visión borrosa o doble?</label>
+                <select id="regBorrosa" name="borrosa">
+                  <option>No</option>
+                  <option>Sí</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="regSequedad">¿Sequedad o ardor en los ojos?</label>
+                <select id="regSequedad" name="sequedad">
+                  <option>No</option>
+                  <option>Sí</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="regDolor">¿Dolor de cabeza recurrente?</label>
+                <select id="regDolor" name="dolor">
+                  <option>No</option>
+                  <option>Sí</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="regPantallas">Tiempo frente a pantallas</label>
+                <select id="regPantallas" name="pantallas">
+                  <option>Menos de 2 horas</option>
+                  <option>2 – 4 horas</option>
+                  <option>Más de 4 horas</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="regUsaLentes">¿Usa lentes o lentes de contacto?</label>
+                <select id="regUsaLentes" name="usaLentes">
+                  <option>No</option>
+                  <option>Sí</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="regAsistencia">Asistencia a la jornada</label>
+                <select id="regAsistencia" name="asistencia">
+                  <option>Sí</option>
+                  <option>No</option>
+                </select>
+              </div>
+
+              <div class="col-span-2 contact-note" id="contactLensNotice" hidden>
+                Recordatorio importante: si usas lentes de contacto, debes retirártelos un día antes de asistir a tu
+                examen en la jornada.
+              </div>
+
+              <div class="col-span-2 form-submit-wrap">
+                <button type="submit" class="btn btn-primary form-submit-btn">Confirmar inscripción gratuita</button>
               </div>
             </div>
+          </form>
+
+          <div id="regSuccess" class="reg-success" hidden>
+            <strong>¡Listo! Tus datos quedaron pre-registrados.</strong>
+            <p>Envía tu ficha por WhatsApp para recibir confirmación inmediata de nuestro equipo.</p>
+            <a id="waConfirmLink" href="https://wa.me/584121266365" target="_blank" rel="noopener"
+              class="btn btn-green">Enviar ficha por WhatsApp</a>
+          </div>
+        </div>
+
+        <aside class="info-panel">
+          <div class="info-card">
+            <h3>Sede Principal en Valera</h3>
+            <p>
+              Sector El Centro, Calle 8 entre Av. Bolívar y Av. 6, diagonal al antiguo Ridolfo, al lado del Edificio
+              Arepaso el Pollo, <strong>Centro Comercial Caravaggio, Planta Baja, Local N° 7</strong>, Valera, Estado
+              Trujillo, Venezuela.
+            </p>
+            <a href="https://maps.google.com/?q=9.3228,-70.6069" target="_blank" rel="noopener"
+              class="info-map-link">Ver ubicación en Google Maps</a>
           </div>
 
-          <button type="submit" class="btn-submit">
-            <span>Enviar Inscripción</span>
-            <i class="fas fa-paper-plane"></i>
-          </button>
-        </form>
+          <div class="info-card">
+            <h3>Canales de atención</h3>
+            <p class="tabular">
+              WhatsApp Citas y Jornadas: <a href="https://wa.me/584121266365" target="_blank" rel="noopener"><strong>+58
+                  412 126 6365</strong></a><br />
+              WhatsApp Óptica Valera: <a href="https://wa.me/584246783609" target="_blank" rel="noopener">+58 424 678
+                3609</a><br />
+              Bot Automatizado (+18): +58 424 715 5358<br />
+              Correo: <a href="mailto:info@doctorvision.online">info@doctorvision.online</a><br />
+              Instagram: <a href="https://www.instagram.com/doctorvision_ve/" target="_blank"
+                rel="noopener">@doctorvision_ve</a> · @doctorvisionjornadas
+            </p>
+          </div>
+
+          <div class="info-card">
+            <h3>Horario de atención</h3>
+            <p class="tabular">
+              Lunes a viernes: 8:00 am – 6:00 pm<br />
+              Sábados: 9:00 am – 1:00 pm<br />
+              Domingos: cerrado
+            </p>
+          </div>
+        </aside>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- Patologías Section -->
-  <section class="patologias" id="patologias">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-badge">
-          <i class="fas fa-heartbeat"></i>
-          <span>Patologías</span>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-logo-white">
+          <img src="assets/site/logo.png" alt="Especialidades Ópticas Doctor Visión C.A." />
         </div>
-        <h2 class="section-title">Detectamos y Tratamos <span class="highlight">Estas Condiciones</span></h2>
+        <p class="footer-copy">Especialidades Ópticas Doctor Visión C.A. · RIF: J-50268657-6 · Valera, Venezuela.</p>
+        <p class="marcadeagua">Versión V1.0 - K.O.D.A </p>
       </div>
-
-      <div class="patologias-grid">
-        <div class="patologia-card">
-          <div class="patologia-icon">
-            <i class="fas fa-eye-slash"></i>
-          </div>
-          <h3>Miopía</h3>
-          <p>Dificultad para ver objetos lejanos. Una de las patologías más comunes.</p>
-          <div class="patologia-solution">
-            <strong>Solución:</strong> Lentes correctivos y tratamientos personalizados
-          </div>
-        </div>
-
-        <div class="patologia-card">
-          <div class="patologia-icon">
-            <i class="fas fa-search"></i>
-          </div>
-          <h3>Hipermetropía</h3>
-          <p>Dificultad para enfocar objetos cercanos. Genera fatiga visual y dolores de cabeza.</p>
-          <div class="patologia-solution">
-            <strong>Solución:</strong> Lentes correctivos y estudios especializados
-          </div>
-        </div>
-
-        <div class="patologia-card">
-          <div class="patologia-icon">
-            <i class="fas fa-compress-alt"></i>
-          </div>
-          <h3>Astigmatismo</h3>
-          <p>Visión borrosa o distorsionada a todas las distancias.</p>
-          <div class="patologia-solution">
-            <strong>Solución:</strong> Exámenes completos y soluciones ópticas especializadas
-          </div>
-        </div>
-
-        <div class="patologia-card">
-          <div class="patologia-icon">
-            <i class="fas fa-birthday-cake"></i>
-          </div>
-          <h3>Presbicia</h3>
-          <p>Pérdida gradual de la visión de cerca. Condición natural de la edad.</p>
-          <div class="patologia-solution">
-            <strong>Solución:</strong> Lentes progresivos y multifocales
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ Section -->
-  <section class="faq" id="faq">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-badge">
-          <i class="fas fa-question-circle"></i>
-          <span>Preguntas Frecuentes</span>
-        </div>
-        <h2 class="section-title">Resolvemos tus <span class="highlight">Dudas</span></h2>
-      </div>
-
-      <div class="faq-grid">
-        <div class="faq-item">
-          <div class="faq-question">
-            <h3>¿Necesito cita previa?</h3>
-            <i class="fas fa-chevron-down"></i>
-          </div>
-          <div class="faq-answer">
-            <p>Recomendamos agendar con antelación para atención sin esperas. En jornadas se atiende por orden de
-              llegada.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <div class="faq-question">
-            <h3>¿Cuánto tarda un examen?</h3>
-            <i class="fas fa-chevron-down"></i>
-          </div>
-          <div class="faq-answer">
-            <p>Entre 15 y 25 minutos, dependiendo de la complejidad del caso.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <div class="faq-question">
-            <h3>¿Tienen variedad de monturas?</h3>
-            <i class="fas fa-chevron-down"></i>
-          </div>
-          <div class="faq-answer">
-            <p>Sí, más de 700 modelos para todas las edades, estilos y presupuestos.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <div class="faq-question">
-            <h3>¿En qué estados trabajan?</h3>
-            <i class="fas fa-chevron-down"></i>
-          </div>
-          <div class="faq-answer">
-            <p>Más de 10 estados de Venezuela, con jornadas itinerantes regulares.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <div class="faq-question">
-            <h3>¿En cuánto tiempo entregan los lentes?</h3>
-            <i class="fas fa-chevron-down"></i>
-          </div>
-          <div class="faq-answer">
-            <p>Entre 3 y 7 días hábiles según la fórmula. Casos especiales pueden tardar más.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <div class="faq-question">
-            <h3>¿Ofrecen garantía?</h3>
-            <i class="fas fa-chevron-down"></i>
-          </div>
-          <div class="faq-answer">
-            <p>Sí, ofrecemos garantía en monturas y cristales para tu tranquilidad.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contacto Section -->
-  <section class="contacto" id="contacto">
-    <div class="container">
-      <div class="contacto-content">
-        <div class="contacto-info">
-          <div class="section-badge">
-            <i class="fas fa-phone"></i>
-            <span>Contacto</span>
-          </div>
-          <h2 class="section-title">Estamos para <span class="highlight">Ayudarte</span></h2>
-          <p>Contáctanos por cualquiera de nuestros canales.</p>
-
-          <div class="contacto-methods">
-            <a href="https://wa.me/584121266365" class="contacto-method" target="_blank">
-              <div class="method-icon whatsapp">
-                <i class="fab fa-whatsapp"></i>
-              </div>
-              <div class="method-info">
-                <h4>WhatsApp</h4>
-                <p>+58 412 126 6365</p>
-              </div>
-            </a>
-
-            <a href="mailto:info@doctorvision.online" class="contacto-method">
-              <div class="method-icon email">
-                <i class="fas fa-envelope"></i>
-              </div>
-              <div class="method-info">
-                <h4>Email</h4>
-                <p>info@doctorvision.online</p>
-              </div>
-            </a>
-
-            <a href="#" class="contacto-method">
-              <div class="method-icon location">
-                <i class="fas fa-map-marker-alt"></i>
-              </div>
-              <div class="method-info">
-                <h4>Ubicación</h4>
-                <p>Valera, Trujillo, Venezuela</p>
-              </div>
-            </a>
-
-            <a href="#" class="contacto-method">
-              <div class="method-icon schedule">
-                <i class="fas fa-clock"></i>
-              </div>
-              <div class="method-info">
-                <h4>Horario</h4>
-                <p>Lun-Vie: 8am-6pm | Sáb: 9am-1pm</p>
-              </div>
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-content">
-        <div class="footer-brand">
-          <a href="#" class="logo">
-            <i class="fas fa-eye"></i>
-            <span>Doctor Visión</span>
-          </a>
-          <p>Especialidades Ópticas Doctor Visión C.A.</p>
-        </div>
-
-        <div class="footer-links">
-          <h4>Enlaces Rápidos</h4>
-          <ul>
-            <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#servicios">Servicios</a></li>
-            <li><a href="#jornadas">Jornadas</a></li>
-            <li><a href="#contacto">Contacto</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-links">
-          <h4>Servicios</h4>
-          <ul>
-            <li><a href="#">Exámenes Visuales</a></li>
-            <li><a href="#">Lentes y Monturas</a></li>
-            <li><a href="#">Jornadas Visuales</a></li>
-            <li><a href="#">Optometría</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-contact">
-          <h4>Contacto</h4>
-          <p><i class="fas fa-phone"></i> +58 412 126 6365</p>
-          <p><i class="fas fa-envelope"></i> info@doctorvision.online</p>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <p>&copy; 2026 Doctor Visión. Todos los derechos reservados.</p>
+      <div class="footer-links">
+        <button type="button" onclick="openLegalModal('privacy')">Políticas de Privacidad</button>
+        <button type="button" onclick="openLegalModal('terms')">Condiciones de Servicio</button>
       </div>
     </div>
   </footer>
 
-  <!-- WhatsApp Float Button -->
-  <a href="https://wa.me/584121266365" class="whatsapp-float" target="_blank">
-    <i class="fab fa-whatsapp"></i>
-  </a>
+  <!-- Mobile Menu Dialog -->
+  <dialog id="mobileMenuDialog" closedby="any" aria-label="Menú móvil">
+    <div class="modal-head">
+      <strong>Doctor Visión</strong>
+      <button type="button" class="btn btn-outline modal-close-btn"
+        onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))" aria-label="Cerrar menú">✕</button>
+    </div>
+    <nav class="modal-body mobile-nav-list" aria-label="Navegación móvil">
+      <a href="#duly" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))">Conoce a Duly</a>
+      <a href="#proceso" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))">Cómo funciona</a>
+      <a href="#jornadas" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))">Jornadas 2026</a>
+      <a href="#servicios" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))">Servicios</a>
+      <a href="#patologias" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))">Patologías</a>
+      <a href="#galeria" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))">Galería</a>
+      <a href="#testimonios" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))">Testimonios</a>
+      <a href="#faq" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))">Preguntas frecuentes</a>
+      <a href="#inscripcion" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))"
+        class="btn btn-primary">Inscribirse gratis</a>
+    </nav>
+  </dialog>
 
-  <script src="app.js"></script>
+  <!-- Gallery Lightbox Dialog with Prev/Next -->
+  <dialog id="galleryDialog" closedby="any" aria-labelledby="galleryDialogCap">
+    <div class="modal-head">
+      <div>
+        <strong id="galleryDialogCap">Galería de Jornadas</strong>
+        <span id="galleryDialogCount" class="gallery-count tabular"></span>
+      </div>
+      <div class="modal-head-actions">
+        <button type="button" class="btn btn-outline modal-close-btn" onclick="stepGalleryModal(-1)"
+          aria-label="Imagen anterior">‹</button>
+        <button type="button" class="btn btn-outline modal-close-btn" onclick="stepGalleryModal(1)"
+          aria-label="Siguiente imagen">›</button>
+        <button type="button" class="btn btn-outline modal-close-btn"
+          onclick="closeTopLayer(document.getElementById('galleryDialog'))" aria-label="Cerrar imagen">✕</button>
+      </div>
+    </div>
+    <div class="modal-body modal-body-media">
+      <img id="galleryDialogImg" alt="Fotografía de jornada Doctor Visión" />
+    </div>
+  </dialog>
+
+  <!-- Legal Dialog -->
+  <dialog id="legalDialog" closedby="any" aria-labelledby="legalTitle">
+    <div class="modal-head">
+      <strong id="legalTitle">Información Legal</strong>
+      <button type="button" class="btn btn-outline modal-close-btn"
+        onclick="closeTopLayer(document.getElementById('legalDialog'))" aria-label="Cerrar">✕</button>
+    </div>
+    <div class="modal-body">
+      <p id="legalBody" class="legal-body-copy"></p>
+    </div>
+  </dialog>
+
+  <script src="app.js" defer></script>
 </body>
 
 </html>

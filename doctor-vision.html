@@ -1,0 +1,1766 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doctor Visión | Óptica y Jornadas Visuales en Venezuela — Con Duly</title>
+  <meta name="description"
+    content="Especialidades Ópticas Doctor Visión C.A. en Valera (C.C. Caravaggio) y jornadas visuales en más de 10 estados de Venezuela. Inscripción gratuita; lentes completos desde $40." />
+  <meta name="theme-color" content="#0A1033" />
+  <link rel="icon" type="image/png" href="assets/site/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <style>
+/* Doctor Visión — rediseño. Tipografía: Bricolage Grotesque (títulos) + DM Sans (texto) */
+@property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
+:root{
+  --dv-blue:#0001F2;--dv-blue-deep:#233C96;--dv-green:#91C12F;--dv-green-stripe:#BCE15A;
+  --duly-black:#0A1033;--ink:#14182B;--muted:#4A5369;--paper:#F4F6FB;--mist:#E6EBF5;--line:#D3DAE8;
+  --danger:#DC2626;--success:#15803D;--ease:cubic-bezier(.23,1,.32,1);
+  --display:'Bricolage Grotesque','DM Sans',system-ui,sans-serif;--body:'DM Sans',system-ui,sans-serif;--r:22px
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:100px;overflow-x:clip}
+body{margin:0;font:400 16px/1.65 var(--body);background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--dv-green);outline-offset:3px}
+.visually-hidden:where(:not(:focus-within,:active)){position:absolute!important;clip-path:inset(50%)!important;width:1px!important;height:1px!important;overflow:hidden!important;white-space:nowrap!important}
+.container{max-width:1220px;margin:0 auto;padding:0 24px;width:100%}
+.tabular{font-variant-numeric:tabular-nums}
+h1,h2,h3{font-family:var(--display);margin:0;line-height:1.05;letter-spacing:-.03em}
+
+/* Progreso de scroll */
+.scroll-progress{position:fixed;inset:0 0 auto;height:3px;background:linear-gradient(90deg,var(--dv-blue),var(--dv-green));transform:scaleX(0);transform-origin:left;z-index:60;pointer-events:none}
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:scroll()){.scroll-progress{animation:prog linear both;animation-timeline:scroll(root block)}@keyframes prog{to{transform:scaleX(1)}}}}
+
+/* Header flotante */
+.site-header{position:sticky;top:0;z-index:50;padding-top:12px;pointer-events:none}
+.header-inner{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px;padding:0 10px 0 22px;background:rgba(255,255,255,.7);backdrop-filter:blur(18px) saturate(170%);-webkit-backdrop-filter:blur(18px) saturate(170%);border:1px solid rgba(20,24,43,.08);border-radius:999px;transition:background .3s,box-shadow .3s,transform .4s var(--ease)}
+.site-header.is-scrolled .header-inner{background:rgba(255,255,255,.93);box-shadow:0 18px 40px -18px rgba(10,16,51,.35)}
+.brand-logo-link{display:inline-flex;flex-shrink:0}
+.brand-logo-img{height:34px;width:auto}
+.nav-links{display:none;gap:4px}
+.nav-links a{position:relative;padding:8px 13px;border-radius:999px;font-size:.88rem;font-weight:600;color:var(--ink);text-decoration:none;white-space:nowrap;transition:background .2s,color .2s}
+.nav-links a.on{background:var(--duly-black);color:#fff}
+@media(hover:hover){.nav-links a:not(.on):hover{background:var(--mist);color:var(--dv-blue)}}
+.header-actions{display:flex;align-items:center;gap:8px}
+.btn.header-wa-btn{display:none}
+.btn.header-cta-btn{padding:9px 16px;font-size:.84rem;min-height:42px}
+@media(min-width:700px){.btn.header-wa-btn{display:inline-flex;padding:9px 16px;min-height:42px}}
+.mobile-menu-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:0;background:var(--mist);color:var(--ink);cursor:pointer}
+@media(min-width:1100px){.mobile-menu-btn{display:none}.nav-links{display:flex}}
+
+/* Botones */
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;min-height:46px;border-radius:999px;border:1.5px solid transparent;font:700 .92rem var(--body);white-space:nowrap;text-decoration:none;cursor:pointer;transition:translate .35s var(--ease),transform .15s var(--ease),background .2s,color .2s,border-color .2s,box-shadow .3s var(--ease)}
+.btn:active{transform:scale(.96)}
+.btn::after{content:'';position:absolute;inset:0;background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);transform:translateX(-120%);pointer-events:none}
+@media(hover:hover){.btn:hover::after{transform:translateX(120%);transition:transform .7s var(--ease)}}
+.btn-primary{background:var(--dv-blue);color:#fff;box-shadow:0 14px 30px -12px rgba(0,1,242,.7)}
+@media(hover:hover){.btn-primary:hover{box-shadow:0 20px 38px -12px rgba(0,1,242,.85)}}
+.btn-green{background:var(--dv-green);color:var(--duly-black);box-shadow:0 14px 30px -14px rgba(145,193,47,.9)}
+.btn-outline{background:#fff;color:var(--ink);border-color:var(--line)}
+@media(hover:hover){.btn-outline:hover{border-color:var(--dv-blue);color:var(--dv-blue)}}
+
+/* Marca */
+.duly-bars{display:inline-flex;gap:6px}
+.duly-bar-blue,.duly-bar-green{width:28px;height:7px;border-radius:99px;background:var(--dv-blue)}
+.duly-bar-green{background:var(--dv-green)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.9rem;font-weight:600;color:var(--dv-blue-deep);max-width:100%}
+.eyebrow-dot{width:9px;height:9px;border-radius:50%;background:var(--dv-green);flex-shrink:0;box-shadow:0 0 0 0 rgba(145,193,47,.6);animation:ping 2.4s infinite}
+@keyframes ping{70%,100%{box-shadow:0 0 0 10px rgba(145,193,47,0)}}
+.section-studio .eyebrow,.section-dark .eyebrow,.section-cobalt .eyebrow{color:var(--dv-green-stripe)}
+
+/* Secciones */
+.section{position:relative;padding:clamp(72px,9vw,120px) 0;background:var(--paper)}
+.section-slate{background:var(--mist)}
+.section-studio,.section-dark{background:radial-gradient(60% 50% at 85% 0,rgba(0,1,242,.38),transparent 70%),var(--duly-black);color:#fff}
+.section-cobalt{background:radial-gradient(50% 60% at 0 100%,rgba(145,193,47,.35),transparent 70%),var(--dv-blue);color:#fff}
+.section-head{max-width:68ch;margin-bottom:52px}
+.section-head h2{font-size:clamp(2.2rem,4.8vw,3.7rem);font-weight:700;margin:14px 0 14px}
+.section-head p{margin:0;font-size:1.08rem;color:var(--muted)}
+:is(.section-studio,.section-cobalt,.section-dark) .section-head p{color:#D5DCF0}
+.hero-grid>*,.story-grid>*,.reg-section-grid>*,.pathology-box>*,.faq-layout>*{min-width:0}
+
+/* HERO: la memoria es el desenfoque que se vuelve nítido */
+.hero{position:relative;overflow:hidden;padding:56px 0 96px;background:var(--paper)}
+.hero::before{content:'';position:absolute;inset:-20%;background:radial-gradient(40% 40% at 78% 30%,rgba(0,1,242,.16),transparent 70%),radial-gradient(36% 36% at 10% 85%,rgba(145,193,47,.28),transparent 70%);animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate3d(-3%,4%,0) scale(1.08)}}
+.hero-rings{position:absolute;right:-14%;top:50%;width:min(980px,110vw);aspect-ratio:1;translate:0 calc(-50% + var(--sy,0)*.12px);border-radius:50%;pointer-events:none;background:repeating-radial-gradient(circle,transparent 0 54px,rgba(0,1,242,.1) 55px 56px);mask:radial-gradient(circle,#000 30%,transparent 70%);-webkit-mask:radial-gradient(circle,#000 30%,transparent 70%)}
+.hero-rings::after{content:'';position:absolute;inset:0;border-radius:50%;background:conic-gradient(from var(--a),transparent 0 300deg,rgba(145,193,47,.35));animation:scan 7s linear infinite}
+@keyframes scan{to{--a:360deg}}
+.hero-grid{position:relative;z-index:1;display:grid;gap:48px;align-items:center}
+@media(min-width:980px){.hero-grid{grid-template-columns:1.1fr .9fr;gap:64px}}
+.hero-title{font-size:clamp(2.7rem,6.2vw,5rem);font-weight:800;letter-spacing:-.045em;line-height:.98;margin:20px 0;max-width:13ch}
+.hero-title .highlight-blue{color:inherit;background:linear-gradient(var(--dv-green),var(--dv-green)) 0 92%/0 .16em no-repeat;animation:uline .9s var(--ease) 1.3s forwards}
+@keyframes uline{to{background-size:100% .16em}}
+.hero-lead{font-size:1.12rem;color:var(--muted);max-width:52ch;margin:0 0 24px}
+.duly-speech{display:flex;align-items:center;gap:12px;background:#fff;border-left:4px solid var(--dv-green);padding:14px 18px;border-radius:4px 18px 18px 4px;margin-bottom:26px;font-size:.95rem;font-weight:500;max-width:52ch;box-shadow:0 14px 30px -18px rgba(10,16,51,.3)}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
+.counters-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;padding:22px 26px;background:var(--duly-black);color:#fff;border-radius:var(--r);box-shadow:0 26px 50px -24px rgba(10,16,51,.7)}
+@media(min-width:560px){.counters-grid{grid-template-columns:repeat(4,1fr)}}
+.counter-item strong{display:block;font:800 2rem/1.1 var(--display);color:var(--dv-green-stripe)}
+.counter-item span{font-size:.82rem;color:#C9D2EA}
+@media(prefers-reduced-motion:no-preference){
+  .js-fx .hero-title .w{display:inline-block;opacity:0;filter:blur(16px);transform:translateY(.35em);animation:focus 1s var(--ease) calc(var(--i)*80ms + 150ms) forwards}
+  @keyframes focus{to{opacity:1;filter:blur(0);transform:none}}
+  .hero-grid>div>:not(.hero-title){animation:up .8s var(--ease) both}
+  .hero-grid>div>:nth-child(3){animation-delay:.55s}.hero-grid>div>:nth-child(4){animation-delay:.65s}.hero-grid>div>:nth-child(5){animation-delay:.75s}.hero-grid>div>:nth-child(6){animation-delay:.85s}
+  @keyframes up{from{opacity:0;transform:translateY(22px)}}
+  .hero-enter-delay{animation:card 1.1s var(--ease) .3s both}
+  @keyframes card{from{opacity:0;transform:translateY(40px) rotate(2deg) scale(.95)}}
+}
+
+/* Estudio interactivo de Duly */
+.duly-stage-card{position:relative;isolation:isolate;background:var(--duly-black);color:#fff;border-radius:32px;padding:20px;box-shadow:0 40px 70px -30px rgba(0,1,242,.55);will-change:transform}
+.duly-stage-card::before{content:'';position:absolute;inset:-2px;z-index:-1;border-radius:34px;background:conic-gradient(from var(--a),var(--dv-blue),var(--dv-green),var(--dv-blue));animation:scan 6s linear infinite}
+.duly-stage-card::after{content:'';position:absolute;inset:0;z-index:-1;border-radius:32px;background:var(--duly-black)}
+.duly-stage-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
+.stage-mode-tabs{display:inline-flex;gap:4px;background:rgba(255,255,255,.12);padding:4px;border-radius:99px}
+.stage-tab{border:0;background:transparent;padding:7px 14px;min-height:36px;border-radius:99px;font:700 .8rem var(--body);color:#E2E8F0;cursor:pointer;transition:background .25s,color .25s}
+.stage-tab[aria-selected=true]{background:var(--dv-green);color:var(--duly-black)}
+.duly-viewport{position:relative;border-radius:22px;overflow:hidden;background:#D5D8DB;aspect-ratio:1}
+.duly-viewport img,.duly-viewport video{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+@media(hover:hover){.duly-stage-card:hover .duly-viewport img{transform:scale(1.05)}}
+.snellen-panel{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:26px 22px;text-align:center;background:#0D1528;color:#fff}
+.snellen-panel[hidden]{display:none}
+.snellen-chart{display:flex;flex-direction:column;gap:8px;margin:auto 0}
+.snellen-row{font-weight:800;letter-spacing:.16em;transition:filter .5s var(--ease);user-select:none}
+.snellen-row.r1{font-size:2.3rem}.snellen-row.r2{font-size:1.5rem}.snellen-row.r3{font-size:1.05rem;color:var(--dv-green-stripe)}.snellen-row.r4{font-size:.82rem;letter-spacing:.1em;opacity:.85}
+.snellen-controls{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.snellen-btn,.pose-chip{border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff;border-radius:12px;font:700 .78rem var(--body);cursor:pointer;min-height:44px;padding:8px 4px;transition:background .25s,color .25s,transform .15s}
+.snellen-btn:active,.pose-chip:active{transform:scale(.95)}
+.snellen-btn[aria-pressed=true]{background:var(--dv-green);color:var(--duly-black);border-color:var(--dv-green)}
+.pose-chip[aria-pressed=true]{background:var(--dv-blue);border-color:var(--dv-blue)}
+.duly-pose-strip{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:14px}
+@media(min-width:440px){.duly-pose-strip{grid-template-columns:repeat(4,1fr)}}
+.duly-caption-bar{margin-top:12px;background:rgba(255,255,255,.1);border-radius:16px;padding:12px 16px;font-size:.88rem;color:#F1F5F9}
+
+/* Ticker */
+.ticker{overflow:hidden;background:var(--dv-blue);color:#fff;padding:16px 0;transform:rotate(-1deg) scale(1.02);margin:-26px 0 -10px;position:relative;z-index:2;box-shadow:0 20px 40px -20px rgba(0,1,242,.6)}
+.ticker-track{display:flex;width:max-content;animation:tick 38s linear infinite}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker span{display:inline-flex;align-items:center;gap:28px;padding-right:28px;font:700 1.15rem var(--display);white-space:nowrap}
+.ticker span::after{content:'';width:10px;height:10px;border-radius:50%;background:var(--dv-green)}
+@keyframes tick{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker-track{animation:none}}
+
+/* Revelado al hacer scroll */
+.reveal-fallback{opacity:0;transform:translateY(20px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.reveal-fallback.is-visible{opacity:1;transform:none}
+@media(prefers-reduced-motion:no-preference){
+  .js-fx .rv{opacity:0;transform:translateY(34px) scale(.98);filter:blur(6px);transition:opacity .8s var(--ease),transform .8s var(--ease),filter .8s var(--ease);transition-delay:calc(var(--d,0)*80ms)}
+  .js-fx .rv.in{opacity:1;transform:none;filter:none}
+}
+
+/* Efecto foco de luz en tarjetas */
+.service-card,.cond-box,.info-card,.pillar-row,details.faq-item,.jornada-spotlight{--sp:rgba(0,1,242,.12);position:relative;overflow:hidden}
+:is(.info-card,.pillar-row,.jornada-spotlight){--sp:rgba(188,225,90,.18)}
+:is(.service-card,.cond-box,.info-card,.pillar-row,details.faq-item,.jornada-spotlight)::before{content:'';position:absolute;inset:0;border-radius:inherit;background:radial-gradient(340px circle at var(--mx,50%) var(--my,50%),var(--sp),transparent 62%);opacity:0;transition:opacity .35s;pointer-events:none}
+@media(hover:hover){:is(.service-card,.cond-box,.info-card,.pillar-row,details.faq-item,.jornada-spotlight):hover::before{opacity:1}}
+
+/* Historia */
+.story-grid{display:grid;gap:40px;align-items:center}
+@media(min-width:920px){.story-grid{grid-template-columns:.95fr 1.05fr;gap:64px}}
+.media-frame{border-radius:32px;overflow:hidden;background:#D5D8DB;border:1px solid rgba(255,255,255,.18);box-shadow:0 40px 70px -30px rgba(0,0,0,.8)}
+.media-frame video{width:100%;aspect-ratio:4/3;object-fit:cover}
+.video-switcher{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.story-copy p{color:#CBD5E9}
+.pillars-list{display:grid;gap:12px;margin-top:26px}
+.pillar-row{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:18px 20px;display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start;transition:transform .4s var(--ease),border-color .3s}
+@media(hover:hover){.pillar-row:hover{transform:translateX(6px);border-color:var(--dv-green)}}
+.pillar-num{width:44px;height:44px;border-radius:14px;background:var(--dv-blue);display:flex;align-items:center;justify-content:center;font:800 1rem var(--display)}
+.pillar-row h3{font-size:1.08rem;font-weight:700;margin-bottom:4px}
+.pillar-row p{margin:0;font-size:.92rem}
+
+/* Jornadas */
+.active-jornadas-grid{display:grid;gap:20px;margin-bottom:28px}
+@media(min-width:820px){.active-jornadas-grid{grid-template-columns:1fr 1fr}}
+.jornada-spotlight{display:flex;flex-direction:column;justify-content:space-between;gap:20px;padding:32px;border-radius:28px;color:#fff;background:linear-gradient(135deg,var(--dv-blue),#16309E);transition:transform .5s var(--ease)}
+@media(hover:hover){.jornada-spotlight:hover{transform:translateY(-6px)}}
+.jornada-spotlight h3{font-size:1.6rem;font-weight:700}
+.jornada-spotlight p{margin:0;color:rgba(255,255,255,.9);font-size:.95rem}
+.jornada-badge-live{display:inline-flex;align-items:center;gap:8px;background:var(--dv-green);color:var(--duly-black);padding:5px 13px;border-radius:99px;font-size:.78rem;font-weight:800;width:fit-content}
+.jornada-badge-live::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--duly-black);animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.2}}
+.conditions-bento{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-bottom:28px}
+.cond-box{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;transition:transform .4s var(--ease)}
+@media(hover:hover){.cond-box:hover{transform:translateY(-4px)}}
+.cond-box strong{display:block;font:700 1.12rem var(--display);margin-bottom:6px}
+.cond-box p{margin:0;font-size:.88rem;color:var(--muted)}
+.cashea-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;background:var(--duly-black);color:#fff;border-radius:24px;padding:24px 28px;margin-bottom:44px}
+.cashea-brand{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.cashea-brand img{height:36px;width:auto;background:#fff;padding:5px 10px;border-radius:8px}
+.cashea-brand span{color:#CBD5E9!important}
+.payment-pills{display:flex;flex-wrap:wrap;gap:8px}
+.payment-pills span{background:rgba(255,255,255,.12);padding:6px 13px;border-radius:99px;font-size:.82rem;font-weight:600}
+.jornadas-controls{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-bottom:20px}
+.tabs-bar{display:inline-flex;flex-wrap:wrap;gap:4px;background:#fff;padding:5px;border-radius:99px;border:1px solid var(--line)}
+.filter-tab{border:0;background:transparent;padding:9px 16px;min-height:40px;border-radius:99px;font:700 .85rem var(--body);color:var(--muted);cursor:pointer;transition:background .25s,color .25s}
+.filter-tab[aria-pressed=true]{background:var(--duly-black);color:#fff}
+.state-chips{display:flex;flex-wrap:wrap;gap:6px}
+.state-chip{border:1px solid var(--line);background:#fff;padding:7px 15px;min-height:40px;border-radius:99px;font:600 .84rem var(--body);color:var(--ink);cursor:pointer;transition:background .25s,color .25s,border-color .25s,transform .15s}
+.state-chip:active{transform:scale(.95)}
+.state-chip[aria-pressed=true]{background:var(--dv-blue);color:#fff;border-color:var(--dv-blue)}
+.section-studio .state-chip{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.22)}
+.section-studio .state-chip[aria-pressed=true]{background:var(--dv-green);color:var(--duly-black);border-color:var(--dv-green)}
+.search-box{padding:10px 18px;min-height:46px;border-radius:99px;border:1px solid var(--line);background:#fff;font:inherit;font-size:.92rem;width:100%;max-width:340px;transition:border-color .2s,box-shadow .2s}
+.search-box:focus{outline:0;border-color:var(--dv-blue);box-shadow:0 0 0 4px rgba(0,1,242,.12)}
+.jornadas-table-wrap{border:1px solid var(--line);border-radius:24px;overflow-x:auto;background:#fff;box-shadow:0 30px 50px -35px rgba(10,16,51,.4)}
+.jornadas-table{width:100%;border-collapse:collapse;min-width:640px}
+.jornadas-table th,.jornadas-table td{padding:15px 20px;text-align:left;border-bottom:1px solid var(--line);font-size:.92rem}
+.jornadas-table th{background:var(--mist);font-size:.82rem;font-weight:700;color:var(--muted)}
+.jornadas-table tr:last-child td{border-bottom:0}
+.jornadas-table tbody tr{animation:row .5s var(--ease) both;transition:background .2s}
+.jornadas-table tbody tr:hover{background:var(--paper)}
+@keyframes row{from{opacity:0;transform:translateX(-14px)}}
+.badge-activa,.badge-realizada{display:inline-block;padding:3px 11px;border-radius:99px;font-size:.76rem;font-weight:800;background:var(--dv-green);color:var(--duly-black)}
+.badge-realizada{background:var(--mist);color:var(--muted);font-weight:600}
+
+/* Servicios */
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.service-card{background:#F4F6FB;color:var(--ink);border-radius:28px;padding:30px;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.service-card.is-featured{background:var(--dv-green)}
+.service-card.is-featured p{color:#1A2E05}
+.service-card.is-featured .service-icon-box{background:var(--duly-black);color:var(--dv-green-stripe)}
+@media(hover:hover){.service-card:hover{transform:translateY(-8px);box-shadow:0 30px 50px -22px rgba(0,0,0,.5)}.service-card:hover .service-icon-box{transform:rotate(-8deg) scale(1.1)}}
+.service-icon-box{width:52px;height:52px;border-radius:16px;background:var(--dv-blue);color:#fff;display:inline-flex;align-items:center;justify-content:center;margin-bottom:18px;transition:transform .5s var(--ease)}
+.service-card h3{font-size:1.25rem;font-weight:700;margin-bottom:8px}
+.service-card p{margin:0;font-size:.94rem;color:var(--muted)}
+
+/* Patologías */
+.pathology-box{display:grid;gap:28px;background:var(--duly-black);color:#fff;border-radius:36px;padding:24px;box-shadow:0 40px 70px -40px rgba(10,16,51,.8)}
+@media(min-width:880px){.pathology-box{grid-template-columns:280px 1fr;padding:34px}}
+.path-tabs{display:flex;flex-direction:column;gap:8px}
+.path-tab{display:flex;justify-content:space-between;align-items:center;text-align:left;padding:14px 18px;min-height:50px;border-radius:16px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);font:700 .95rem var(--body);color:#E2E8F0;cursor:pointer;transition:background .25s,color .25s,padding .3s var(--ease)}
+.path-tab span:last-child{transition:transform .3s var(--ease)}
+.path-tab[aria-selected=true]{background:var(--dv-green);color:var(--duly-black);border-color:var(--dv-green)}
+@media(hover:hover){.path-tab:hover span:last-child{transform:translateX(5px)}}
+.path-stage{display:grid;gap:26px;align-items:center}
+@media(min-width:680px){.path-stage{grid-template-columns:1.05fr .95fr}}
+.path-photo-wrap{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/3;background:#D5D8DB}
+.path-photo-wrap img{width:100%;height:100%;object-fit:cover;transition:filter .6s var(--ease),transform .8s var(--ease)}
+.path-photo-wrap.is-blurred img{filter:blur(7px);transform:scale(1.06)}
+.vision-toggle{position:absolute;bottom:12px;left:12px;background:rgba(10,16,51,.9);color:#fff;border:1px solid rgba(255,255,255,.25);padding:9px 16px;min-height:38px;border-radius:99px;font:600 .8rem var(--body);cursor:pointer}
+.pathology-box #pathSummary{color:var(--dv-green-stripe)!important}
+.pathology-box #pathDesc{color:#CBD5E9!important}
+.pathology-box #pathTitle{font-size:clamp(1.9rem,3vw,2.5rem)!important}
+
+/* Galería */
+.gallery-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:768px){.gallery-grid{grid-template-columns:repeat(4,1fr)}.gallery-grid>:nth-child(1),.gallery-grid>:nth-child(6){grid-column:span 2;grid-row:span 2;aspect-ratio:auto}}
+.gallery-btn{padding:0;border:0;border-radius:20px;overflow:hidden;cursor:zoom-in;aspect-ratio:4/3;background:#D5D8DB;position:relative}
+.gallery-btn img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.gallery-btn::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(0,1,242,.5),transparent 55%);opacity:0;transition:opacity .4s}
+@media(hover:hover){.gallery-btn:hover img{transform:scale(1.08)}.gallery-btn:hover::after{opacity:1}}
+.orgs-strip{margin-top:34px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.org-pill{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);padding:8px 16px;border-radius:99px;font-size:.86rem;font-weight:600}
+
+/* FAQ */
+.faq-layout{display:grid;gap:36px;align-items:start}
+@media(min-width:900px){.faq-layout{grid-template-columns:340px 1fr}.duly-faq-card{position:sticky;top:110px}}
+.duly-faq-card{background:#fff;border:1px solid var(--line);border-radius:32px;padding:18px;text-align:center}
+.duly-faq-card img{border-radius:22px;margin-bottom:14px}
+.faq-list{display:grid;gap:10px}
+details.faq-item{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 24px;interpolate-size:allow-keywords;transition:border-color .25s,box-shadow .3s}
+details.faq-item[open]{border-color:var(--dv-blue);box-shadow:0 20px 40px -28px rgba(0,1,242,.6)}
+details.faq-item summary{display:flex;justify-content:space-between;align-items:center;gap:16px;font:700 1.05rem var(--display);cursor:pointer;list-style:none}
+details.faq-item summary::-webkit-details-marker{display:none}
+details.faq-item summary span{display:grid;place-items:center;width:32px;height:32px;flex-shrink:0;border-radius:50%;background:var(--mist);transition:transform .4s var(--ease),background .25s,color .25s}
+details.faq-item[open] summary span{transform:rotate(135deg);background:var(--dv-blue);color:#fff}
+details.faq-item p{margin:12px 0 0;color:var(--muted);font-size:.96rem}
+details.faq-item::details-content{block-size:0;overflow:clip;transition:block-size .45s var(--ease),content-visibility .45s allow-discrete}
+details.faq-item[open]::details-content{block-size:auto}
+
+/* Inscripción */
+.reg-section-grid{display:grid;gap:36px}
+@media(min-width:960px){.reg-section-grid{grid-template-columns:1.15fr .85fr}}
+.form-card{background:#F4F6FB;color:var(--ink);border-radius:36px;padding:clamp(24px,4vw,40px);box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.form-card h2{font-size:clamp(1.8rem,3vw,2.3rem)!important;font-weight:700!important}
+.form-grid{display:grid;gap:14px}
+@media(min-width:560px){.form-grid{grid-template-columns:1fr 1fr}.col-span-2{grid-column:1/-1}}
+.field label{display:block;font-size:.84rem;font-weight:700;margin-bottom:5px}
+.field .hint{display:block;font-size:.78rem;color:var(--muted);margin-bottom:5px}
+.field :is(input,select,textarea){width:100%;padding:10px 14px;min-height:46px;border:1.5px solid var(--line);border-radius:14px;background:#fff;color:var(--ink);font:inherit;font-size:.93rem;transition:border-color .2s,box-shadow .2s,background .2s}
+.field :is(input,select,textarea):focus{outline:0;border-color:var(--dv-blue);box-shadow:0 0 0 4px rgba(0,1,242,.12)}
+:is(input,select,textarea):is(:user-invalid,.user-invalid-fallback){border-color:var(--danger)!important;background:#FEF2F2!important}
+:is(input,select,textarea):is(:user-valid,.user-valid-fallback){border-color:var(--success)}
+.error-msg{display:none;color:var(--danger);font-size:.8rem;font-weight:600;margin-top:4px}
+:is(input,select,textarea):is(:user-invalid,.user-invalid-fallback)+.error-msg{display:block;animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.contact-note{background:#FEF3C7;color:#92400E;padding:12px 16px;border-radius:14px;font-size:.86rem;font-weight:600}
+#regSuccess:not([hidden]){animation:up .6s var(--ease)}
+.info-panel{display:flex;flex-direction:column;gap:16px}
+.info-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:24px;padding:26px}
+.info-card h3{font-size:1.2rem;margin-bottom:10px;color:var(--dv-green-stripe)}
+.info-card p,.info-card a{color:#E2E8F0;font-size:.94rem;text-decoration:none}
+.info-card a:hover{text-decoration:underline}
+
+/* Footer */
+.site-footer{background:#070A1F;color:#94A3B8;padding:44px 0}
+.footer-inner{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;font-size:.88rem}
+.footer-logo-white{background:#F2F3F5;padding:8px 14px;border-radius:12px;display:inline-block}
+.footer-logo-white img{height:34px;width:auto}
+.footer-links{display:flex;flex-wrap:wrap;gap:18px}
+.footer-links button{background:none;border:0;padding:0;color:#CBD5E1;font:inherit;cursor:pointer;text-decoration:underline}
+
+/* Diálogos */
+dialog{border:0;border-radius:32px;padding:0;max-width:680px;width:calc(100% - 32px);box-shadow:0 30px 70px -20px rgba(10,16,51,.6);opacity:0;transition:opacity .3s,transform .3s var(--ease),display .3s,overlay .3s;transition-behavior:allow-discrete}
+@media(prefers-reduced-motion:no-preference){dialog{transform:translateY(24px) scale(.95)}}
+:is(dialog[open]):where(:not([data-closing])){opacity:1;@starting-style{opacity:0}@media(prefers-reduced-motion:no-preference){transform:none;@starting-style{transform:translateY(24px) scale(.95)}}}
+dialog::backdrop{background:rgba(10,16,51,0);backdrop-filter:blur(0);transition:background .3s,backdrop-filter .3s,display .3s,overlay .3s;transition-behavior:allow-discrete}
+:is(dialog[open]):where(:not([data-closing]))::backdrop{background:rgba(10,16,51,.65);backdrop-filter:blur(6px);@starting-style{background:rgba(10,16,51,0);backdrop-filter:blur(0)}}
+.modal-head{padding:20px 24px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.modal-body{padding:24px}
+
+</style>
+</head>
+
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-logo-link" aria-label="Doctor Visión Inicio">
+        <img src="assets/site/logo.png" alt="Especialidades Ópticas Doctor Visión C.A." class="brand-logo-img" />
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#duly">Conoce a Duly</a>
+        <a href="#jornadas">Jornadas 2026</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#patologias">Patologías</a>
+        <a href="#galeria">Galería</a>
+        <a href="#faq">Preguntas</a>
+        <a href="#inscripcion">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/584121266365" target="_blank" rel="noopener"
+          class="btn btn-outline header-wa-btn">WhatsApp</a>
+        <a href="#inscripcion" class="btn btn-primary header-cta-btn">Inscribirse gratis</a>
+        <button type="button" class="mobile-menu-btn" aria-label="Abrir menú"
+          onclick="document.getElementById('mobileMenuDialog').showModal()">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            aria-hidden="true">
+            <path d="M3 12h18M3 6h18M3 18h18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-rings" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-enter">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            C.C. Caravaggio, Valera · Jornadas en +10 estados
+          </div>
+          <h1 class="hero-title">
+            Tu salud visual, en <span class="highlight-blue">buenas manos</span> en toda Venezuela.
+          </h1>
+          <p class="hero-lead">
+            Exámenes computarizados, refracción objetiva y subjetiva, más de 700 monturas y jornadas visuales
+            itinerantes para comunidades, empresas e instituciones.
+          </p>
+          <div class="duly-speech">
+            <div class="duly-bars" aria-hidden="true"><span class="duly-bar-blue"></span><span
+                class="duly-bar-green"></span></div>
+            <span>“¡Hola! Soy Duly. Tranquilo, revisarte la vista dura 15 a 25 minutos y no duele. Yo te
+              acompaño.”</span>
+          </div>
+          <div class="hero-ctas">
+            <a href="#inscripcion" class="btn btn-primary">Inscribirse gratis en jornada</a>
+            <a href="https://wa.me/584121266365" target="_blank" rel="noopener" class="btn btn-green">Agendar por
+              WhatsApp</a>
+            <a href="#jornadas" class="btn btn-outline">Ver fechas 2026</a>
+          </div>
+
+          <div class="counters-grid tabular" aria-label="Trayectoria de Doctor Visión">
+            <div class="counter-item">
+              <strong>1.000+</strong>
+              <span>Clientes atendidos</span>
+            </div>
+            <div class="counter-item">
+              <strong>700+</strong>
+              <span>Monturas disponibles</span>
+            </div>
+            <div class="counter-item">
+              <strong>10+</strong>
+              <span>Estados del país</span>
+            </div>
+            <div class="counter-item">
+              <strong>50+</strong>
+              <span>Jornadas visuales</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Duly Studio -->
+        <aside class="duly-stage-card hero-enter-delay" aria-label="Estudio interactivo de Duly">
+          <div class="duly-stage-top">
+            <div class="duly-bars" aria-hidden="true"><span class="duly-bar-blue"></span><span
+                class="duly-bar-green"></span></div>
+            <div class="stage-mode-tabs" role="tablist" aria-label="Modo del estudio">
+              <button type="button" id="tabStudioDuly" class="stage-tab" role="tab" aria-selected="true"
+                onclick="setStudioMode('duly', this)">Duly</button>
+              <button type="button" class="stage-tab" role="tab" aria-selected="false"
+                onclick="setStudioMode('snellen', this)">Prueba Snellen</button>
+            </div>
+          </div>
+
+          <div class="duly-viewport">
+            <img id="dulyHeroImg" src="assets/web/duly-pose-2.webp"
+              alt="Duly saludando con una sonrisa y sus lentes azules" />
+            <video id="dulyHeroVideo" src="assets/duly/video/duly-exam-1.mp4" playsinline muted loop controls hidden
+              aria-label="Video de Duly examinando la vista"></video>
+
+            <div class="snellen-panel" id="snellenPanel" hidden>
+              <div style="font-size:0.8rem;font-weight:700;letter-spacing:0.06em;color:var(--dv-green-stripe);">CARTILLA
+                INTERACTIVA · ¿HASTA QUÉ LÍNEA LEES?</div>
+              <div class="snellen-chart">
+                <div class="snellen-row r1">E F P T O Z</div>
+                <div class="snellen-row r2">L P E D P E C F D</div>
+                <div class="snellen-row r3">E D F C Z P · VALERA</div>
+                <div class="snellen-row r4">DOCTOR VISIÓN · C.C. CARAVAGGIO</div>
+              </div>
+              <div>
+                <div class="snellen-controls" role="group" aria-label="Simular enfoque">
+                  <button type="button" class="snellen-btn" aria-pressed="true"
+                    onclick="setSnellen('normal', this)">20/20</button>
+                  <button type="button" class="snellen-btn" aria-pressed="false"
+                    onclick="setSnellen('miopia', this)">Miopía</button>
+                  <button type="button" class="snellen-btn" aria-pressed="false"
+                    onclick="setSnellen('astigmatismo', this)">Astigmat.</button>
+                  <button type="button" class="snellen-btn" aria-pressed="false"
+                    onclick="setSnellen('presbicia', this)">Presbicia</button>
+                </div>
+                <p id="snellenNote" style="margin:10px 0 0;font-size:0.78rem;color:#CBD5E1;">Visión 20/20: enfoque
+                  nítido a distancia y de cerca.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="duly-pose-strip" role="group" aria-label="Cambiar pose de Duly">
+            <button type="button" class="pose-chip" aria-pressed="true"
+              onclick="setDulyPose('saludo', this)">Saludo</button>
+            <button type="button" class="pose-chip" aria-pressed="false"
+              onclick="setDulyPose('montura', this)">Montura</button>
+            <button type="button" class="pose-chip" aria-pressed="false"
+              onclick="setDulyPose('oftalmo', this)">Examen</button>
+            <button type="button" class="pose-chip" aria-pressed="false"
+              onclick="setDulyPose('limpieza', this)">Cuidado</button>
+          </div>
+
+          <div class="duly-caption-bar">
+            <span id="dulyHeroCaption">“¡Hola! Soy Duly. ¿Cuándo fue la última vez que te revisaste la vista?”</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+        <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Inscripción gratuita</span><span>Examen computarizado</span><span>+700 monturas</span><span>Lentes completos desde $40</span><span>Jornadas en +10 estados</span><span>Cuotas con Cashea</span><span>Garantía en monturas y cristales</span><span>Inscripción gratuita</span><span>Examen computarizado</span><span>+700 monturas</span><span>Lentes completos desde $40</span><span>Jornadas en +10 estados</span><span>Cuotas con Cashea</span><span>Garantía en monturas y cristales</span></div></div>
+
+    <!-- CONOCE A DULY Y PROPUESTA DE VALOR -->
+    <section id="duly" class="section section-studio">
+      <div class="container story-grid reveal-on-scroll">
+        <div>
+          <div class="media-frame">
+            <video id="storyVideo" src="assets/duly/video/duly-exam-2.mp4" poster="assets/web/duly-opto-4.webp"
+              playsinline controls muted aria-label="Duly en consulta optométrica"></video>
+          </div>
+          <div class="video-switcher">
+            <button type="button" class="state-chip video-switch-btn" aria-pressed="true"
+              onclick="switchStoryVideo('assets/duly/video/duly-exam-2.mp4', 'Duly en revisión cercana con linterna y oftalmoscopio.', this)">Video
+              1: Revisión cercana</button>
+            <button type="button" class="state-chip video-switch-btn" aria-pressed="false"
+              onclick="switchStoryVideo('assets/duly/video/duly-exam-1.mp4', 'Duly te da la bienvenida y revisa tu fórmula paso a paso.', this)">Video
+              2: Examen en consulta</button>
+          </div>
+          <p id="storyVideoCaption" style="margin:10px 0 0;font-size:0.86rem;color:#CBD5E1;font-weight:500;">Duly en
+            revisión cercana con linterna y oftalmoscopio.</p>
+        </div>
+
+        <div class="story-copy">
+          <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Nuestra esencia</div>
+          <h2 style="font-size:clamp(1.9rem,3.3vw,2.7rem);font-weight:800;margin:14px 0 14px;color:#FFFFFF;">
+            Que nadie deje de cuidar su vista por miedo o por olvido.
+          </h2>
+          <p style="margin:0 0 14px;">
+            En <strong>Doctor Visión</strong> nos dedicamos a cuidar tu salud visual con un enfoque integral.
+            Contamos con especialistas en optometría y oftalmología que acercan la atención profesional a cada
+            comunidad de Venezuela.
+          </p>
+          <p style="margin:0;">
+            Cuando <strong>Duley</strong> abrió Doctor Visión en Valera, quiso que cada paciente se sintiera
+            atendido como en casa. De ahí nace <strong>Duly</strong>: nuestro optometrista cercano que te explica
+            todo claro y sin presiones.
+          </p>
+
+          <div class="pillars-list">
+            <div class="pillar-row">
+              <div class="pillar-num">01</div>
+              <div>
+                <h3>Exámenes visuales personalizados</h3>
+                <p>Evaluaciones completas con examen computarizado, refracción objetiva y subjetiva para recomendar
+                  la mejor solución.</p>
+              </div>
+            </div>
+            <div class="pillar-row">
+              <div class="pillar-num">02</div>
+              <div>
+                <h3>Lentes y monturas de calidad</h3>
+                <p>Más de 700 modelos modernos y cómodos con cristales de visión sencilla, bifocales y
+                  progresivos/multifocales.</p>
+              </div>
+            </div>
+            <div class="pillar-row">
+              <div class="pillar-num">03</div>
+              <div>
+                <h3>Jornadas visuales en todo el país</h3>
+                <p>Atención especializada directa a comunidades, empresas e instituciones educativas en más de 10
+                  estados.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JORNADAS VISUALES (CORAZÓN DEL NEGOCIO) -->
+    <section id="jornadas" class="section section-slate">
+      <div class="container">
+        <div class="section-head reveal-on-scroll">
+          <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Modelo de jornadas itinerantes
+          </div>
+          <h2>Jornadas visuales en toda Venezuela</h2>
+          <p>La inscripción previa es gratuita. En la jornada disfrutas de examen computarizado, asesoría y lentes
+            completos todo incluido.</p>
+        </div>
+
+        <!-- 2 Jornadas Activas -->
+        <div class="active-jornadas-grid reveal-on-scroll">
+          <article class="jornada-spotlight">
+            <div>
+              <span class="jornada-badge-live">JORNADA ACTIVA · 30/11 – 01/12</span>
+              <h3 style="margin-top:14px;">El Vigía, Mérida — Escuela Grupo Tovar</h3>
+              <p style="margin-top:8px;">Horario de atención: 8:00 am – 6:00 pm. Inscripción gratuita; servicio
+                completo desde $40 con inicial mínima de $25.</p>
+            </div>
+            <div>
+              <button type="button" class="btn btn-green"
+                onclick="selectJornadaAndScroll('El Vigía, Mérida — Escuela Grupo Tovar')">Inscribirme en El
+                Vigía</button>
+            </div>
+          </article>
+
+          <article class="jornada-spotlight" style="background:var(--duly-black);">
+            <div>
+              <span class="jornada-badge-live">JORNADA ACTIVA · 27/11 – 28/11</span>
+              <h3 style="margin-top:14px;">Boconó, Trujillo — Trapiche de los Clavos</h3>
+              <p style="margin-top:8px;">Atención para toda la comunidad. Consulta exonerada con la compra de tus
+                lentes; opciones con Cashea y apartado.</p>
+            </div>
+            <div>
+              <button type="button" class="btn btn-green"
+                onclick="selectJornadaAndScroll('Boconó, Trujillo — Trapiche de los Clavos')">Inscribirme en
+                Boconó</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Condiciones Transparentes -->
+        <div class="conditions-bento reveal-on-scroll">
+          <div class="cond-box">
+            <strong>Inscripción 100% gratuita</strong>
+            <p>Reservar tu cupo no tiene costo. Atendemos en jornadas de 8:00 am a 6:00 pm.</p>
+          </div>
+          <div class="cond-box">
+            <strong>Lentes desde $40 en jornadas</strong>
+            <p>Incluye examen computarizado, montura, cristales (visión sencilla, bifocales o progresivos), estuche y
+              paño. (Sede Valera: visión sencilla desde $25, bifocales $35, multifocales $40).</p>
+          </div>
+          <div class="cond-box">
+            <strong>Consulta exonerada</strong>
+            <p>Con la compra de tus lentes, el costo del examen visual queda totalmente exonerado.</p>
+          </div>
+          <div class="cond-box">
+            <strong>Inicial mínima desde $25</strong>
+            <p>O el porcentaje equivalente según tu nivel en Cashea. Precios anclados a tasa BCV del día.</p>
+          </div>
+        </div>
+
+        <!-- Cashea y Formas de Pago -->
+        <div class="cashea-row reveal-on-scroll">
+          <div class="cashea-brand">
+            <img src="assets/site/cashea.png" alt="Logo Cashea" />
+            <div>
+              <strong style="display:block;font-size:1rem;">Cuotas sin intereses con Cashea y Plan de
+                Apartado</strong>
+              <span style="font-size:0.86rem;color:var(--muted);">También puedes optar por nuestro plan de apartado
+                personalizado (pago máximo en 30 días continuos; entrega al completar el pago).</span>
+            </div>
+          </div>
+          <div class="payment-pills" aria-label="Formas de pago aceptadas">
+            <span>Punto de venta</span>
+            <span>Pago Móvil</span>
+            <span>Zelle</span>
+            <span>Efectivo</span>
+            <span>Transferencia bancaria</span>
+          </div>
+        </div>
+
+        <!-- Explorador Completo de las 27 Jornadas 2026 -->
+        <div class="jornadas-controls">
+          <div class="tabs-bar" role="group" aria-label="Filtrar por estatus">
+            <button type="button" class="filter-tab" aria-pressed="true" onclick="setStatusFilter('all', this)">Todas
+              (27)</button>
+            <button type="button" class="filter-tab" aria-pressed="false"
+              onclick="setStatusFilter('Activa', this)">Activas (2)</button>
+            <button type="button" class="filter-tab" aria-pressed="false"
+              onclick="setStatusFilter('Realizada', this)">Realizadas (25)</button>
+          </div>
+
+          <div class="state-chips" role="group" aria-label="Filtrar por estado">
+            <button type="button" class="state-chip" aria-pressed="true"
+              onclick="setStateFilter('all', this)">Todos</button>
+            <button type="button" class="state-chip" aria-pressed="false"
+              onclick="setStateFilter('Trujillo', this)">Trujillo</button>
+            <button type="button" class="state-chip" aria-pressed="false"
+              onclick="setStateFilter('Mérida', this)">Mérida</button>
+            <button type="button" class="state-chip" aria-pressed="false"
+              onclick="setStateFilter('Falcón', this)">Falcón</button>
+            <button type="button" class="state-chip" aria-pressed="false"
+              onclick="setStateFilter('Cojedes', this)">Cojedes</button>
+            <button type="button" class="state-chip" aria-pressed="false"
+              onclick="setStateFilter('Aragua', this)">Aragua</button>
+          </div>
+
+          <input type="search" id="jornadaSearchInput" class="search-box"
+            placeholder="Buscar ciudad, institución o fecha..." aria-label="Buscar jornada"
+            oninput="renderJornadasTable()" />
+        </div>
+
+        <div class="jornadas-table-wrap">
+          <table class="jornadas-table">
+            <thead>
+              <tr>
+                <th>Fechas (2026)</th>
+                <th>Jornada / Sede</th>
+                <th>Estado</th>
+                <th>Estatus</th>
+                <th>Acción</th>
+              </tr>
+            </thead>
+            <tbody id="jornadasTbody"></tbody>
+          </table>
+        </div>
+
+        <div style="text-align:center;margin-top:20px;">
+          <button type="button" id="toggleMoreJornadasBtn" class="btn btn-outline" onclick="toggleShowAllJornadas()">Ver
+            las 27 jornadas de 2026</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS (6) -->
+    <section id="servicios" class="section section-cobalt">
+      <div class="container">
+        <div class="section-head reveal-on-scroll">
+          <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Soluciones ópticas</div>
+          <h2>Servicios diseñados para tu bienestar visual</h2>
+          <p>Equipos computarizados, charlas preventivas y asesoría estética para niños, jóvenes, adultos y adultos
+            mayores.</p>
+        </div>
+
+        <div class="services-grid reveal-on-scroll">
+          <article class="service-card">
+            <div class="service-icon-box" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </div>
+            <h3>Exámenes visuales personalizados</h3>
+            <p>Evaluación completa con examen computarizado, refracción objetiva y subjetiva y descarte de
+              patologías del globo ocular.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon-box" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="8" width="8" height="6" rx="2" />
+                <rect x="14" y="8" width="8" height="6" rx="2" />
+                <path d="M10 11h4" />
+              </svg>
+            </div>
+            <h3>Monturas y lentes oftálmicos</h3>
+            <p>Más de 700 modelos de monturas con cristales elaborados con tecnología de punta: visión sencilla,
+              bifocales y progresivos/multifocales.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon-box" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 16v-4" />
+                <path d="M12 8h.01" />
+              </svg>
+            </div>
+            <h3>Asesoría profesional</h3>
+            <p>Orientación personalizada para elegir la mejor solución visual y estética según tu estilo de vida,
+              rostro y requerimientos médicos.</p>
+          </article>
+
+          <article class="service-card is-featured">
+            <div class="service-icon-box" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <h3>Jornadas visuales</h3>
+            <p>Campañas en más de 10 estados con charlas educativas, diagnóstico y adquisición de lentes para
+              comunidades, empresas e instituciones.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon-box" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9" />
+                <circle cx="12" cy="12" r="4" />
+              </svg>
+            </div>
+            <h3>Lentes de contacto</h3>
+            <p>Adaptación de lentes blandos y rígidos, con asesoría práctica sobre uso correcto, higiene y cuidado
+              seguro.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon-box" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+              </svg>
+            </div>
+            <h3>Salud visual infantil</h3>
+            <p>Detección temprana de problemas visuales en niños para acompañar su desarrollo académico, deportivo
+              y bienestar diario.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PATOLOGÍAS QUE ATENDEMOS (5) -->
+    <section id="patologias" class="section section-slate">
+      <div class="container">
+        <div class="section-head reveal-on-scroll">
+          <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Corrección y prevención</div>
+          <h2>Patologías visuales que atendemos</h2>
+          <p>Explora cada condición y prueba cómo cambia la nitidez con la corrección óptica adecuada.</p>
+        </div>
+
+        <div class="pathology-box reveal-on-scroll">
+          <div class="path-tabs" role="tablist" aria-label="Seleccionar patología">
+            <button type="button" class="path-tab" role="tab" aria-selected="true"
+              onclick="selectPathology('miopia', this)"><span>Miopía</span><span>→</span></button>
+            <button type="button" class="path-tab" role="tab" aria-selected="false"
+              onclick="selectPathology('hipermetropia', this)"><span>Hipermetropía</span><span>→</span></button>
+            <button type="button" class="path-tab" role="tab" aria-selected="false"
+              onclick="selectPathology('astigmatismo', this)"><span>Astigmatismo</span><span>→</span></button>
+            <button type="button" class="path-tab" role="tab" aria-selected="false"
+              onclick="selectPathology('presbicia', this)"><span>Presbicia</span><span>→</span></button>
+            <button type="button" class="path-tab" role="tab" aria-selected="false"
+              onclick="selectPathology('otras', this)"><span>Otras condiciones</span><span>→</span></button>
+          </div>
+
+          <div class="path-stage">
+            <div class="path-photo-wrap" id="pathPhotoWrap">
+              <img id="pathImg" src="assets/web/path-myopia.webp" alt="Miopía" />
+              <button type="button" class="vision-toggle" id="visionSimBtn" onclick="toggleVisionSim()">Simular
+                visión sin lentes</button>
+            </div>
+            <div>
+              <h3 id="pathTitle" style="font-size:1.8rem;font-weight:800;margin-bottom:8px;">Miopía</h3>
+              <p id="pathSummary" style="font-weight:700;color:var(--dv-blue);margin:0 0 12px;">Dificultad para
+                ver objetos lejanos</p>
+              <p id="pathDesc" style="color:var(--muted);margin:0 0 20px;">Una de las patologías más comunes.
+                Ofrecemos lentes correctivos y tratamientos personalizados para mejorar tu visión a distancia con
+                nitidez.</p>
+              <a href="#inscripcion" class="btn btn-green">Evaluar mi vista</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA REAL E INSTITUCIONES -->
+    <section id="galeria" class="section section-studio">
+      <div class="container">
+        <div class="section-head reveal-on-scroll">
+          <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Jornadas reales en Venezuela
+          </div>
+          <h2>Así vivimos nuestras jornadas visuales</h2>
+          <p>Fotografías reales de nuestras atenciones en comunidades, empresas e instituciones educativas. Haz
+            clic en cualquier imagen para ampliarla.</p>
+        </div>
+
+        <div class="gallery-grid reveal-on-scroll">
+          <button type="button" class="gallery-btn"
+            onclick="openGalleryModal('assets/web/gallery-1.webp', 'Atención optométrica en jornada comunitaria')">
+            <img src="assets/web/gallery-1.webp" loading="lazy" alt="Atención optométrica en jornada comunitaria" />
+          </button>
+          <button type="button" class="gallery-btn"
+            onclick="openGalleryModal('assets/web/gallery-2.webp', 'Evaluación visual personalizada')">
+            <img src="assets/web/gallery-2.webp" loading="lazy" alt="Evaluación visual personalizada" />
+          </button>
+          <button type="button" class="gallery-btn"
+            onclick="openGalleryModal('assets/web/gallery-3.webp', 'Selección de monturas con asesoría')">
+            <img src="assets/web/gallery-3.webp" loading="lazy" alt="Selección de monturas con asesoría" />
+          </button>
+          <button type="button" class="gallery-btn"
+            onclick="openGalleryModal('assets/web/gallery-4.webp', 'Equipo de Doctor Visión en jornada')">
+            <img src="assets/web/gallery-4.webp" loading="lazy" alt="Equipo de Doctor Visión en jornada" />
+          </button>
+          <button type="button" class="gallery-btn"
+            onclick="openGalleryModal('assets/web/gallery-5.webp', 'Atención integral a pacientes')">
+            <img src="assets/web/gallery-5.webp" loading="lazy" alt="Atención integral a pacientes" />
+          </button>
+          <button type="button" class="gallery-btn"
+            onclick="openGalleryModal('assets/web/gallery-6.webp', 'Examen computarizado en campo')">
+            <img src="assets/web/gallery-6.webp" loading="lazy" alt="Examen computarizado en campo" />
+          </button>
+          <button type="button" class="gallery-btn"
+            onclick="openGalleryModal('assets/web/gallery-7.webp', 'Variedad de más de 700 monturas')">
+            <img src="assets/web/gallery-7.webp" loading="lazy" alt="Variedad de más de 700 monturas" />
+          </button>
+          <button type="button" class="gallery-btn"
+            onclick="openGalleryModal('assets/web/jornada-valera.webp', 'Sede Principal Valera — C.C. Caravaggio')">
+            <img src="assets/web/jornada-valera.webp" loading="lazy"
+              alt="Centro de Valera donde queda el C.C. Caravaggio" />
+          </button>
+        </div>
+
+        <div class="orgs-strip" aria-label="Público objetivo e instituciones atendidas">
+          <strong style="font-size:0.9rem;color:#FFFFFF;">Atendemos a:</strong>
+          <span class="org-pill">Comunidades</span>
+          <span class="org-pill">Turboven</span>
+          <span class="org-pill">ESSERCA</span>
+          <span class="org-pill">UNELLEZ</span>
+          <span class="org-pill">Ministerio de Ambiente</span>
+          <span class="org-pill">Zonas Educativas</span>
+          <span class="org-pill">Escuelas y Organizaciones</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PREGUNTAS FRECUENTES (7 REALES) -->
+    <section id="faq" class="section section-slate">
+      <div class="container">
+        <div class="section-head reveal-on-scroll">
+          <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Dudas resueltas sin rodeos
+          </div>
+          <h2>Preguntas frecuentes</h2>
+        </div>
+
+        <div class="faq-layout reveal-on-scroll">
+          <aside class="duly-faq-card">
+            <img src="assets/web/duly-expr-2.webp" loading="lazy"
+              alt="Duly con expresión pensativa respondiendo preguntas frecuentes" />
+            <div class="duly-bars" aria-hidden="true" style="margin-bottom:8px;"><span
+                class="duly-bar-blue"></span><span class="duly-bar-green"></span></div>
+            <p style="margin:0;font-size:0.9rem;font-weight:600;">“Si tienes otra pregunta sobre tu fórmula o
+              una jornada, escríbeme directo por WhatsApp.”</p>
+          </aside>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>¿Necesito cita previa? <span>+</span></summary>
+              <p>Recomendamos agendar con antelación para atención sin esperas en nuestra sede de Valera; en
+                jornadas se atiende por orden de llegada.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿Cuánto tarda un examen? <span>+</span></summary>
+              <p>Entre 15 y 25 minutos.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿Tienen variedad de monturas? <span>+</span></summary>
+              <p>Sí, más de 700 modelos para todas las edades, estilos y presupuestos.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿En qué estados trabajan? <span>+</span></summary>
+              <p>En más de 10 estados de Venezuela, con jornadas visibles en Trujillo, Mérida, Falcón, Cojedes y
+                Aragua durante 2026.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿En cuánto tiempo entregan los lentes? <span>+</span></summary>
+              <p>Entre 3 y 7 días hábiles según la fórmula; casos especiales (o pedidos Cashea) pueden tardar
+                entre 1 y 10 días hábiles.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿Atienden niños y adultos mayores? <span>+</span></summary>
+              <p>Sí, atendemos pacientes de todas las edades.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿Ofrecen garantía? <span>+</span></summary>
+              <p>Sí, ofrecemos garantía en monturas y cristales.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSCRIPCIÓN COMPLETA Y CONTACTO -->
+    <section id="inscripcion" class="section section-dark">
+      <div class="container reg-section-grid">
+        <div class="form-card reveal-on-scroll">
+          <div class="duly-bars" aria-hidden="true"><span class="duly-bar-blue"></span><span
+              class="duly-bar-green"></span></div>
+          <h2 style="font-size:1.85rem;font-weight:800;margin:12px 0 6px;">Inscripción gratuita o cita</h2>
+          <p style="color:var(--muted);margin:0 0 22px;font-size:0.93rem;">Completa tus datos clínicos previos
+            para agilizar tu atención en sede o en jornada.</p>
+
+          <form id="regForm">
+            <div class="form-grid">
+              <div class="field col-span-2">
+                <label for="regJornada">Jornada o Sede</label>
+                <select id="regJornada" required>
+                  <option value="El Vigía, Mérida — Escuela Grupo Tovar (30/11 – 01/12)">El Vigía, Mérida —
+                    Escuela Grupo Tovar (30/11 – 01/12 · Activa)</option>
+                  <option value="Boconó, Trujillo — Trapiche de los Clavos (27/11 – 28/11)">Boconó, Trujillo —
+                    Trapiche de los Clavos (27/11 – 28/11 · Activa)</option>
+                  <option value="Sede Principal Valera — C.C. Caravaggio, Local 7">Sede Principal Valera — C.C.
+                    Caravaggio, Local 7</option>
+                  <option value="Solicitar jornada para mi empresa o comunidad">Solicitar jornada para mi
+                    empresa o comunidad</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="regNombre">Nombre</label>
+                <input type="text" id="regNombre" required autocomplete="given-name" data-error="errNombre" />
+                <div id="errNombre" class="error-msg">Ingresa tu nombre.</div>
+              </div>
+
+              <div class="field">
+                <label for="regApellido">Apellido</label>
+                <input type="text" id="regApellido" required autocomplete="family-name" data-error="errApellido" />
+                <div id="errApellido" class="error-msg">Ingresa tu apellido.</div>
+              </div>
+
+              <div class="field">
+                <label for="regCedula">Cédula</label>
+                <input type="text" id="regCedula" required pattern="[VvEe]?[- ]?[0-9]{6,10}" data-error="errCedula" />
+                <div id="errCedula" class="error-msg">Ingresa una cédula válida (ej. 20123456).</div>
+              </div>
+
+              <div class="field">
+                <label for="regTelefono">Teléfono / WhatsApp</label>
+                <span id="hintTel" class="hint">Ejemplo: 0412-1266365</span>
+                <input type="tel" id="regTelefono" required autocomplete="tel" pattern="[0-9+\-\s()]{7,}"
+                  aria-describedby="hintTel" data-error="errTel" />
+                <div id="errTel" class="error-msg">Ingresa un número de teléfono válido.</div>
+              </div>
+
+              <div class="field">
+                <label for="regSexo">Sexo</label>
+                <select id="regSexo" required>
+                  <option value="">Selecciona</option>
+                  <option>Femenino</option>
+                  <option>Masculino</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="regEdad">Edad</label>
+                <input type="number" id="regEdad" min="1" max="120" required data-error="errEdad" />
+                <div id="errEdad" class="error-msg">Indica tu edad (1 a 120).</div>
+              </div>
+
+              <div class="field">
+                <label for="regDomicilio">Domicilio / Ciudad</label>
+                <input type="text" id="regDomicilio" required data-error="errDomicilio" />
+                <div id="errDomicilio" class="error-msg">Indica tu dirección o ciudad.</div>
+              </div>
+
+              <div class="field">
+                <label for="regCorreo">Correo electrónico</label>
+                <input type="email" id="regCorreo" required autocomplete="email" data-error="errCorreo" />
+                <div id="errCorreo" class="error-msg">Ingresa un correo con formato usuario@dominio.com.</div>
+              </div>
+
+              <div class="field">
+                <label for="regBorrosa">¿Visión borrosa o doble?</label>
+                <select id="regBorrosa">
+                  <option>No</option>
+                  <option>Sí</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="regSequedad">¿Sequedad o ardor en los ojos?</label>
+                <select id="regSequedad">
+                  <option>No</option>
+                  <option>Sí</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="regDolor">¿Dolor de cabeza recurrente?</label>
+                <select id="regDolor">
+                  <option>No</option>
+                  <option>Sí</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="regPantallas">Tiempo frente a pantallas</label>
+                <select id="regPantallas">
+                  <option>Menos de 2 horas</option>
+                  <option>2 – 4 horas</option>
+                  <option>Más de 4 horas</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="regUsaLentes">¿Usa lentes o lentes de contacto?</label>
+                <select id="regUsaLentes">
+                  <option>No</option>
+                  <option>Sí</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="regAsistencia">Asistencia a la jornada</label>
+                <select id="regAsistencia">
+                  <option>Sí</option>
+                  <option>No</option>
+                </select>
+              </div>
+
+              <div class="col-span-2 contact-note" id="contactLensNotice" hidden>
+                Recordatorio importante: si usas lentes de contacto, debes retirártelos un día antes de asistir
+                a tu examen en la jornada.
+              </div>
+
+              <div class="col-span-2" style="margin-top:6px;">
+                <button type="submit" class="btn btn-primary" style="width:100%;">Confirmar inscripción
+                  gratuita</button>
+              </div>
+            </div>
+          </form>
+
+          <div id="regSuccess" hidden
+            style="margin-top:20px;padding:18px;border-radius:14px;background:#ECFDF5;border:1px solid #A7F3D0;">
+            <strong style="color:#065F46;display:block;margin-bottom:6px;">¡Listo! Tus datos quedaron
+              pre-registrados.</strong>
+            <p style="margin:0 0 14px;font-size:0.9rem;color:#047857;">Envía tu ficha por WhatsApp para recibir
+              confirmación inmediata de nuestro equipo.</p>
+            <a id="waConfirmLink" href="https://wa.me/584121266365" target="_blank" rel="noopener"
+              class="btn btn-green">Enviar ficha por WhatsApp</a>
+          </div>
+        </div>
+
+        <aside class="info-panel reveal-on-scroll">
+          <div class="info-card">
+            <h3>Sede Principal en Valera</h3>
+            <p>
+              Sector El Centro, Calle 8 entre Av. Bolívar y Av. 6, diagonal al antiguo Ridolfo, al lado del
+              Edificio Arepaso el Pollo, <strong>Centro Comercial Caravaggio, Planta Baja, Local N° 7</strong>,
+              Valera, Estado Trujillo, Venezuela.
+            </p>
+            <a href="https://maps.google.com/?q=9.3228,-70.6069" target="_blank" rel="noopener"
+              style="color:var(--dv-green-stripe);font-weight:700;">Ver ubicación en Google Maps →</a>
+          </div>
+
+          <div class="info-card">
+            <h3>Canales de atención</h3>
+            <p>
+              WhatsApp Citas y Jornadas: <a href="https://wa.me/584121266365" target="_blank" rel="noopener"><strong>+58
+                  412 126 6365</strong></a><br />
+              WhatsApp Óptica Valera: <a href="https://wa.me/584246783609" target="_blank" rel="noopener">+58
+                424 678 3609</a><br />
+              Bot Automatizado (+18): +58 424 715 5358<br />
+              Correo: <a href="mailto:info@doctorvision.online">info@doctorvision.online</a><br />
+              Instagram: <a href="https://www.instagram.com/doctorvision_ve/" target="_blank"
+                rel="noopener">@doctorvision_ve</a> · @doctorvisionjornadas
+            </p>
+          </div>
+
+          <div class="info-card">
+            <h3>Horario de atención</h3>
+            <p>
+              Lunes a viernes: 8:00 am – 6:00 pm<br />
+              Sábados: 9:00 am – 1:00 pm<br />
+              Domingos: cerrado
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-logo-white">
+          <img src="assets/site/logo.png" alt="Especialidades Ópticas Doctor Visión C.A." />
+        </div>
+        <p style="margin:10px 0 0;">Especialidades Ópticas Doctor Visión C.A. · RIF: J-50268657-6 · Valera, Venezuela.
+        </p>
+      </div>
+      <div class="footer-links">
+        <button type="button" onclick="openLegalModal('privacy')">Políticas de Privacidad</button>
+        <button type="button" onclick="openLegalModal('terms')">Condiciones de Servicio</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Menu Dialog -->
+  <dialog id="mobileMenuDialog" closedby="any" aria-label="Menú móvil">
+    <div class="modal-head">
+      <strong>Doctor Visión</strong>
+      <button type="button" class="btn btn-outline" style="padding:6px 14px;min-height:36px;"
+        onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))" aria-label="Cerrar menú">✕</button>
+    </div>
+    <div class="modal-body" style="display:flex;flex-direction:column;gap:14px;">
+      <a href="#duly" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))"
+        style="font-weight:700;color:var(--ink);text-decoration:none;">Conoce a Duly</a>
+      <a href="#jornadas" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))"
+        style="font-weight:700;color:var(--ink);text-decoration:none;">Jornadas 2026</a>
+      <a href="#servicios" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))"
+        style="font-weight:700;color:var(--ink);text-decoration:none;">Servicios</a>
+      <a href="#patologias" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))"
+        style="font-weight:700;color:var(--ink);text-decoration:none;">Patologías</a>
+      <a href="#galeria" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))"
+        style="font-weight:700;color:var(--ink);text-decoration:none;">Galería</a>
+      <a href="#faq" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))"
+        style="font-weight:700;color:var(--ink);text-decoration:none;">Preguntas frecuentes</a>
+      <a href="#inscripcion" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))"
+        class="btn btn-primary">Inscribirse gratis</a>
+    </div>
+  </dialog>
+
+  <!-- Gallery Lightbox Dialog -->
+  <dialog id="galleryDialog" closedby="any" aria-labelledby="galleryDialogCap">
+    <div class="modal-head">
+      <strong id="galleryDialogCap">Galería de Jornadas</strong>
+      <button type="button" class="btn btn-outline" style="padding:6px 14px;min-height:36px;"
+        onclick="closeTopLayer(document.getElementById('galleryDialog'))" aria-label="Cerrar imagen">✕</button>
+    </div>
+    <div class="modal-body" style="padding:16px;">
+      <img id="galleryDialogImg" src="" alt="Fotografía de jornada Doctor Visión"
+        style="width:100%;border-radius:14px;" />
+    </div>
+  </dialog>
+
+  <!-- Legal Dialog -->
+  <dialog id="legalDialog" closedby="any" aria-labelledby="legalTitle">
+    <div class="modal-head">
+      <strong id="legalTitle">Información Legal</strong>
+      <button type="button" class="btn btn-outline" style="padding:6px 14px;min-height:36px;"
+        onclick="closeTopLayer(document.getElementById('legalDialog'))" aria-label="Cerrar">✕</button>
+    </div>
+    <div class="modal-body">
+      <p id="legalBody" style="margin:0;color:var(--muted);"></p>
+    </div>
+  </dialog>
+
+  <script>
+/* Efectos de la web. Se carga ANTES de app.js (no lo modifica). */
+(() => {
+  const d = document, root = d.documentElement;
+  const ok = matchMedia('(prefers-reduced-motion: no-preference)').matches;
+  const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  root.classList.add('js-fx');
+
+  // 1. Titular del hero: cada palabra entra "enfocándose"
+  const t = d.querySelector('.hero-title');
+  if (t) {
+    let i = 0;
+    const wrap = (n) => [...n.childNodes].forEach((c) => {
+      if (c.nodeType !== 3) return wrap(c);
+      const f = d.createDocumentFragment();
+      c.textContent.split(/(\s+)/).forEach((s) => {
+        if (!s.trim()) return f.append(s);
+        const w = d.createElement('span');
+        w.className = 'w';
+        w.style.setProperty('--i', i++);
+        w.textContent = s;
+        f.append(w);
+      });
+      c.replaceWith(f);
+    });
+    wrap(t);
+  }
+
+  // 2. Revelado escalonado (sustituye a .reveal-on-scroll)
+  const lists = '.services-grid,.gallery-grid,.conditions-bento,.faq-list,.pillars-list,.active-jornadas-grid,.info-panel';
+  d.querySelectorAll('.reveal-on-scroll').forEach((el) => {
+    el.classList.remove('reveal-on-scroll');
+    if (el.matches(lists)) [...el.children].forEach((c, n) => { c.classList.add('rv'); c.style.setProperty('--d', n); });
+    else el.classList.add('rv');
+  });
+  const rvIO = new IntersectionObserver((es) => es.forEach((e) => {
+    if (e.isIntersecting) { e.target.classList.add('in'); rvIO.unobserve(e.target); }
+  }), { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+  d.querySelectorAll('.rv').forEach((el) => (ok ? rvIO.observe(el) : el.classList.add('in')));
+
+  // 3. Contadores animados
+  const fmt = (n) => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+  const cIO = new IntersectionObserver((es) => es.forEach((e) => {
+    if (!e.isIntersecting) return;
+    cIO.unobserve(e.target);
+    const { to, suf } = e.target._c, t0 = performance.now();
+    const step = (now) => {
+      const p = Math.min(1, (now - t0) / 1600);
+      e.target.textContent = fmt(to * (1 - Math.pow(2, -10 * p))) + (p === 1 ? suf : '');
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }), { threshold: 0.6 });
+  if (ok) d.querySelectorAll('.counter-item strong').forEach((el) => {
+    const m = el.textContent.match(/^([\d.]+)(.*)$/);
+    if (!m) return;
+    el._c = { to: +m[1].replace(/\./g, ''), suf: m[2] };
+    el.textContent = '0';
+    cIO.observe(el);
+  });
+
+  // 4. Foco de luz en tarjetas y botones magnéticos (solo ratón)
+  if (fine) {
+    const spot = '.service-card,.cond-box,.info-card,.pillar-row,.faq-item,.jornada-spotlight';
+    d.addEventListener('pointermove', (e) => {
+      const c = e.target.closest?.(spot);
+      if (!c) return;
+      const r = c.getBoundingClientRect();
+      c.style.setProperty('--mx', e.clientX - r.left + 'px');
+      c.style.setProperty('--my', e.clientY - r.top + 'px');
+    }, { passive: true });
+    if (ok) d.querySelectorAll('.btn-primary,.btn-green').forEach((b) => {
+      b.addEventListener('pointermove', (e) => {
+        const r = b.getBoundingClientRect();
+        b.style.translate = `${(e.clientX - r.left - r.width / 2) * 0.18}px ${(e.clientY - r.top - r.height / 2) * 0.3}px`;
+      });
+      b.addEventListener('pointerleave', () => { b.style.translate = ''; });
+    });
+  }
+
+  // 5. Parallax suave de los anillos del hero
+  const hero = d.querySelector('.hero');
+  if (hero && ok) {
+    let raf = 0;
+    addEventListener('scroll', () => {
+      if (raf) return;
+      raf = requestAnimationFrame(() => { hero.style.setProperty('--sy', scrollY); raf = 0; });
+    }, { passive: true });
+  }
+
+  // 6. Menú: resalta la sección visible
+  const links = [...d.querySelectorAll('.nav-links a')];
+  const spy = new IntersectionObserver((es) => es.forEach((e) => {
+    if (!e.isIntersecting) return;
+    links.forEach((a) => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-45% 0px -50% 0px' });
+  links.forEach((a) => { const s = d.querySelector(a.getAttribute('href')); if (s) spy.observe(s); });
+})();
+
+</script>
+  <script>
+(() => {
+  const prefersNoMotion = window.matchMedia('(prefers-reduced-motion: no-preference)').matches;
+
+  // 1. Shrinking Header & Scroll Progress Fallback
+  const header = document.getElementById('siteHeader');
+  const progressBar = document.getElementById('scrollProgress');
+  const supportsScrollTimeline = CSS.supports('(animation-timeline: scroll()) and (animation-range: 0% 100%)');
+
+  const onScroll = () => {
+    const y = window.scrollY;
+    header.classList.toggle('is-scrolled', y > 24);
+    if (!supportsScrollTimeline && prefersNoMotion && progressBar) {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = max > 0 ? Math.min(1, y / max) : 0;
+      progressBar.style.transform = `scaleX(${pct})`;
+    }
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // 2. Scroll Reveal Fallback (when CSS view-timeline isn't supported)
+  const supportsViewTimeline = CSS.supports('(animation-timeline: view()) and (animation-range: entry)');
+  if (!supportsViewTimeline && prefersNoMotion) {
+    const els = document.querySelectorAll('.reveal-on-scroll');
+    els.forEach((el) => el.classList.add('reveal-fallback'));
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    els.forEach((el) => io.observe(el));
+  }
+
+  // 3. Hero Interactive Duly Studio (Poses / Snellen / Video)
+  const dulyPoses = {
+    saludo: {
+      src: 'assets/web/duly-pose-2.webp',
+      alt: 'Duly saludando con una sonrisa y sus lentes azules',
+      quote: '“¡Hola! Soy Duly. ¿Cuándo fue la última vez que te revisaste la vista?”'
+    },
+    montura: {
+      src: 'assets/web/duly-opto-2.webp',
+      alt: 'Duly sosteniendo la montura de prueba para el examen',
+      quote: '“Tranquilo, revisarte la vista dura entre 15 y 25 minutos y no duele.”'
+    },
+    oftalmo: {
+      src: 'assets/web/duly-opto-3.webp',
+      alt: 'Duly revisando con el oftalmoscopio',
+      quote: '“Revisamos cada detalle de tu globo ocular con equipos computarizados.”'
+    },
+    limpieza: {
+      src: 'assets/web/duly-opto-1.webp',
+      alt: 'Duly limpiando unos lentes con su paño de microfibra',
+      quote: '“Limpia tus lentes con cariño. Cada compra incluye estuche y paño.”'
+    }
+  };
+
+  window.setDulyPose = (key, btn) => {
+    const pose = dulyPoses[key];
+    if (!pose) return;
+    setStudioMode('duly', document.getElementById('tabStudioDuly'));
+    const img = document.getElementById('dulyHeroImg');
+    img.src = pose.src;
+    img.alt = pose.alt;
+    document.getElementById('dulyHeroCaption').textContent = pose.quote;
+    document.querySelectorAll('.pose-chip').forEach((b) => b.setAttribute('aria-pressed', 'false'));
+    if (btn) btn.setAttribute('aria-pressed', 'true');
+  };
+
+  window.setStudioMode = (mode, btn) => {
+    document.querySelectorAll('.stage-tab').forEach((b) => b.setAttribute('aria-selected', 'false'));
+    if (btn) btn.setAttribute('aria-selected', 'true');
+    const img = document.getElementById('dulyHeroImg');
+    const vid = document.getElementById('dulyHeroVideo');
+    const snellen = document.getElementById('snellenPanel');
+    const caption = document.getElementById('dulyHeroCaption');
+
+    img.hidden = mode !== 'duly';
+    vid.hidden = mode !== 'video';
+    snellen.hidden = mode !== 'snellen';
+
+    if (mode === 'video') {
+      vid.play().catch(() => { });
+      caption.textContent = '“Así te acompaño paso a paso durante tu examen visual.”';
+    } else {
+      vid.pause();
+    }
+
+    if (mode === 'snellen') {
+      caption.textContent = '“¿Leíste esto entrecerrando los ojos? Creo que tenemos que hablar.”';
+    }
+  };
+
+  const snellenModes = {
+    normal: { blur: '0px', text: 'Visión 20/20: enfoque nítido a distancia y de cerca.' },
+    miopia: { blur: '3.2px', text: 'Miopía: los objetos lejanos se ven borrosos.' },
+    astigmatismo: { blur: '1.9px', text: 'Astigmatismo: líneas y letras con doble contorno.' },
+    presbicia: { blur: '2.5px', text: 'Presbicia: dificultad para enfocar lectura cercana.' }
+  };
+
+  window.setSnellen = (mode, btn) => {
+    const cfg = snellenModes[mode];
+    if (!cfg) return;
+    document.querySelectorAll('.snellen-row').forEach((r) => { r.style.filter = `blur(${cfg.blur})`; });
+    document.getElementById('snellenNote').textContent = cfg.text;
+    document.querySelectorAll('.snellen-btn').forEach((b) => b.setAttribute('aria-pressed', 'false'));
+    if (btn) btn.setAttribute('aria-pressed', 'true');
+  };
+
+  // 4. Story Video Switcher
+  window.switchStoryVideo = (src, label, btn) => {
+    const v = document.getElementById('storyVideo');
+    if (v) {
+      v.src = src;
+      v.play().catch(() => { });
+    }
+    const cap = document.getElementById('storyVideoCaption');
+    if (cap) cap.textContent = label;
+    document.querySelectorAll('.video-switch-btn').forEach((b) => b.setAttribute('aria-pressed', 'false'));
+    if (btn) btn.setAttribute('aria-pressed', 'true');
+  };
+
+  // 5. All 27 Real 2026 Jornadas from docs/README.txt
+  const jornadas2026 = [
+    { fecha: '30/11 – 01/12', lugar: 'El Vigía, Mérida — Escuela Grupo Tovar', estadoVen: 'Mérida', status: 'Activa' },
+    { fecha: '27/11 – 28/11', lugar: 'Boconó, Trujillo — Trapiche de los Clavos', estadoVen: 'Trujillo', status: 'Activa' },
+    { fecha: '22/11', lugar: 'Punto Fijo, Falcón', estadoVen: 'Falcón', status: 'Realizada' },
+    { fecha: '19/11', lugar: 'Tinaquillo, Cojedes', estadoVen: 'Cojedes', status: 'Realizada' },
+    { fecha: '18/11', lugar: 'ESSERCA, San Carlos, Cojedes', estadoVen: 'Cojedes', status: 'Realizada' },
+    { fecha: '16/11', lugar: 'Mirimire, Falcón', estadoVen: 'Falcón', status: 'Realizada' },
+    { fecha: '13/11 – 14/11', lugar: 'Sabana de Mendoza, Trujillo', estadoVen: 'Trujillo', status: 'Realizada' },
+    { fecha: '30/10 – 31/10', lugar: 'Trapiche Los Clavos, Boconó, Trujillo', estadoVen: 'Trujillo', status: 'Realizada' },
+    { fecha: '20/10 – 21/10', lugar: 'Ministerio de Ambiente, San Carlos, Cojedes', estadoVen: 'Cojedes', status: 'Realizada' },
+    { fecha: '19/10', lugar: 'UNELLEZ San Carlos, Cojedes', estadoVen: 'Cojedes', status: 'Realizada' },
+    { fecha: '16/10', lugar: 'Punto Fijo, Falcón', estadoVen: 'Falcón', status: 'Realizada' },
+    { fecha: '15/10', lugar: 'Vela de Coro, Falcón', estadoVen: 'Falcón', status: 'Realizada' },
+    { fecha: '29/09 – 30/09', lugar: 'Trujillo capital', estadoVen: 'Trujillo', status: 'Realizada' },
+    { fecha: '18/09', lugar: 'Tinaquillo, Cojedes', estadoVen: 'Cojedes', status: 'Realizada' },
+    { fecha: '17/09', lugar: 'San Carlos, Cojedes', estadoVen: 'Cojedes', status: 'Realizada' },
+    { fecha: '15/09', lugar: 'Coro, Falcón', estadoVen: 'Falcón', status: 'Realizada' },
+    { fecha: '10/09 – 11/09', lugar: 'Boconó, Trujillo', estadoVen: 'Trujillo', status: 'Realizada' },
+    { fecha: '30/07', lugar: 'Coro, Falcón', estadoVen: 'Falcón', status: 'Realizada' },
+    { fecha: '28/07', lugar: 'Turboven, Maracay, Aragua', estadoVen: 'Aragua', status: 'Realizada' },
+    { fecha: '16/07 – 17/07', lugar: 'Villa de Cura, Aragua', estadoVen: 'Aragua', status: 'Realizada' },
+    { fecha: '16/05', lugar: 'Casa del PSUV, Mcpio. Anzoátegui, Cojedes', estadoVen: 'Cojedes', status: 'Realizada' },
+    { fecha: '18/04', lugar: 'Tinaquillo, Cojedes (SINAFUM)', estadoVen: 'Cojedes', status: 'Realizada' },
+    { fecha: '16/04 – 17/04', lugar: 'Zona Educativa, Mcpio. Tinaco, Cojedes', estadoVen: 'Cojedes', status: 'Realizada' },
+    { fecha: '16/03 – 17/03', lugar: 'Zona Educativa, Cojedes', estadoVen: 'Cojedes', status: 'Realizada' },
+    { fecha: '15/03 – 15/04', lugar: 'Zona Educativa sede San Carlos, Cojedes', estadoVen: 'Cojedes', status: 'Realizada' },
+    { fecha: '27/02 – 28/02', lugar: 'Sabana de Mendoza, Trujillo', estadoVen: 'Trujillo', status: 'Realizada' },
+    { fecha: '26/01 – 28/01', lugar: 'Valera, Trujillo (Sede C.C. Caravaggio)', estadoVen: 'Trujillo', status: 'Realizada' }
+  ];
+
+  let activeStatusFilter = 'all';
+  let activeStateFilter = 'all';
+  let showAllRows = false;
+
+  window.setStatusFilter = (status, btn) => {
+    activeStatusFilter = status;
+    document.querySelectorAll('.filter-tab').forEach((b) => b.setAttribute('aria-pressed', 'false'));
+    if (btn) btn.setAttribute('aria-pressed', 'true');
+    renderJornadasTable();
+  };
+
+  window.setStateFilter = (stateName, btn) => {
+    activeStateFilter = stateName;
+    document.querySelectorAll('.state-chip').forEach((b) => b.setAttribute('aria-pressed', 'false'));
+    if (btn) btn.setAttribute('aria-pressed', 'true');
+    renderJornadasTable();
+  };
+
+  window.toggleShowAllJornadas = () => {
+    showAllRows = !showAllRows;
+    renderJornadasTable();
+  };
+
+  window.renderJornadasTable = () => {
+    const tbody = document.getElementById('jornadasTbody');
+    const q = (document.getElementById('jornadaSearchInput')?.value || '').toLowerCase().trim();
+    const filtered = jornadas2026.filter((j) => {
+      const okStatus = activeStatusFilter === 'all' || j.status === activeStatusFilter;
+      const okState = activeStateFilter === 'all' || j.estadoVen === activeStateFilter;
+      const okQ = !q || j.lugar.toLowerCase().includes(q) || j.fecha.toLowerCase().includes(q) || j.estadoVen.toLowerCase().includes(q);
+      return okStatus && okState && okQ;
+    });
+
+    const limit = showAllRows || q || activeStatusFilter !== 'all' || activeStateFilter !== 'all' ? filtered.length : 8;
+    const visible = filtered.slice(0, limit);
+
+    if (!visible.length) {
+      tbody.innerHTML = '<tr><td colspan="5" style="color:var(--muted);">No encontramos jornadas con ese filtro. Prueba con otro estado o escríbenos por WhatsApp.</td></tr>';
+    } else {
+      tbody.innerHTML = visible.map((j) => `
+        <tr>
+          <td class="tabular"><strong>${j.fecha}</strong></td>
+          <td>${j.lugar}</td>
+          <td>${j.estadoVen}</td>
+          <td><span class="${j.status === 'Activa' ? 'badge-activa' : 'badge-realizada'}">${j.status}</span></td>
+          <td>
+            <button type="button" class="btn ${j.status === 'Activa' ? 'btn-primary' : 'btn-outline'}" style="padding:7px 14px;min-height:38px;font-size:0.82rem;" onclick="selectJornadaAndScroll('${j.lugar.replace(/'/g, "\\'")}')">
+              ${j.status === 'Activa' ? 'Inscribirme' : 'Solicitar nueva fecha'}
+            </button>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    const moreBtn = document.getElementById('toggleMoreJornadasBtn');
+    if (moreBtn) {
+      if (filtered.length <= 8 || q || activeStatusFilter !== 'all' || activeStateFilter !== 'all') {
+        moreBtn.hidden = true;
+      } else {
+        moreBtn.hidden = false;
+        moreBtn.textContent = showAllRows ? 'Mostrar menos jornadas' : `Ver las ${filtered.length} jornadas de 2026`;
+      }
+    }
+  };
+
+  window.selectJornadaAndScroll = (nombre) => {
+    const sel = document.getElementById('regJornada');
+    if (sel) {
+      let opt = Array.from(sel.options).find((o) => o.value === nombre);
+      if (!opt) {
+        opt = new Option(nombre, nombre);
+        sel.add(opt);
+      }
+      sel.value = nombre;
+    }
+    document.getElementById('inscripcion')?.scrollIntoView({ behavior: prefersNoMotion ? 'smooth' : 'auto' });
+    setTimeout(() => document.getElementById('regNombre')?.focus(), 250);
+  };
+
+  // 6. Pathologies Showcase
+  const pathologiesData = {
+    miopia: {
+      title: 'Miopía',
+      summary: 'Dificultad para ver objetos lejanos',
+      desc: 'Una de las patologías más comunes. Ofrecemos lentes correctivos y tratamientos personalizados para mejorar tu visión a distancia con nitidez.',
+      img: 'assets/web/path-myopia.webp'
+    },
+    hipermetropia: {
+      title: 'Hipermetropía',
+      summary: 'Dificultad para enfocar objetos cercanos',
+      desc: 'Genera fatiga visual y dolores de cabeza. Se corrige con lentes y estudios especializados de refracción objetiva y subjetiva.',
+      img: 'assets/web/path-hypermetropia.webp'
+    },
+    astigmatismo: {
+      title: 'Astigmatismo',
+      summary: 'Visión borrosa o distorsionada a todas las distancias',
+      desc: 'Curvatura irregular de la córnea. Realizamos exámenes computarizados completos para detectarlo y adaptar soluciones ópticas precisas.',
+      img: 'assets/web/path-astigmatism.webp'
+    },
+    presbicia: {
+      title: 'Presbicia',
+      summary: 'Pérdida gradual de la visión de cerca',
+      desc: 'Condición natural de la edad. Disponemos de cristales progresivos y multifocales para leer y usar pantallas sin esfuerzo.',
+      img: 'assets/web/path-presbyopia.webp'
+    },
+    otras: {
+      title: 'Otras condiciones oculares',
+      summary: 'Detección temprana y orientación profesional',
+      desc: 'Descarte preventivo de estrabismo, ambliopía, ojo seco, cataratas y más, con atención cálida para niños y adultos mayores.',
+      img: 'assets/web/path-others.webp'
+    }
+  };
+
+  let isVisionBlurred = false;
+  window.selectPathology = (key, btn) => {
+    const p = pathologiesData[key];
+    if (!p) return;
+    document.getElementById('pathTitle').textContent = p.title;
+    document.getElementById('pathSummary').textContent = p.summary;
+    document.getElementById('pathDesc').textContent = p.desc;
+    const img = document.getElementById('pathImg');
+    img.src = p.img;
+    img.alt = p.title;
+    document.querySelectorAll('.path-tab').forEach((b) => b.setAttribute('aria-selected', 'false'));
+    if (btn) btn.setAttribute('aria-selected', 'true');
+  };
+
+  window.toggleVisionSim = () => {
+    isVisionBlurred = !isVisionBlurred;
+    const wrap = document.getElementById('pathPhotoWrap');
+    const btn = document.getElementById('visionSimBtn');
+    wrap.classList.toggle('is-blurred', isVisionBlurred);
+    btn.textContent = isVisionBlurred ? 'Ver con corrección Doctor Visión' : 'Simular visión sin lentes';
+  };
+
+  // 7. Top-Layer Dialog Helpers (Modern Web Guidance: closedby="any" + closeTopLayer + fallback)
+  let supportsDisplayTransition;
+  function canTransitionDisplay() {
+    if (supportsDisplayTransition !== undefined) return supportsDisplayTransition;
+    if (!window.CSS?.supports?.('transition-behavior', 'allow-discrete') || !document.body) return false;
+    const probe = document.createElement('div');
+    probe.style.cssText = 'transition: display 1s allow-discrete !important; display: block;';
+    document.body.appendChild(probe);
+    getComputedStyle(probe).display;
+    probe.style.display = 'none';
+    supportsDisplayTransition = getComputedStyle(probe).display === 'block';
+    probe.remove();
+    return supportsDisplayTransition;
+  }
+
+  function supportsTopLayerExit() {
+    return Boolean(window.CSS?.supports?.('overlay', 'auto') && canTransitionDisplay());
+  }
+
+  window.closeTopLayer = async (dialog) => {
+    if (!dialog || !dialog.open) return;
+    if (!supportsTopLayerExit()) {
+      dialog.setAttribute('data-closing', '');
+      const anims = dialog.getAnimations({ subtree: true });
+      if (anims.length) {
+        await Promise.race([
+          Promise.allSettled(anims.map((a) => a.finished)),
+          new Promise((r) => setTimeout(r, 400))
+        ]);
+      }
+      if (!dialog.hasAttribute('data-closing')) return;
+      dialog.removeAttribute('data-closing');
+    }
+    dialog.close();
+  };
+
+  document.querySelectorAll('dialog').forEach((dlg) => {
+    dlg.addEventListener('cancel', (e) => {
+      e.preventDefault();
+      window.closeTopLayer(dlg);
+    });
+    if (!('closedBy' in HTMLDialogElement.prototype)) {
+      dlg.addEventListener('click', (e) => {
+        if (e.target !== dlg) return;
+        const r = dlg.getBoundingClientRect();
+        const inside = r.top <= e.clientY && e.clientY <= r.top + r.height && r.left <= e.clientX && e.clientX <= r.left + r.width;
+        if (!inside) window.closeTopLayer(dlg);
+      });
+    }
+  });
+
+  window.openGalleryModal = (src, caption) => {
+    const dlg = document.getElementById('galleryDialog');
+    document.getElementById('galleryDialogImg').src = src;
+    document.getElementById('galleryDialogCap').textContent = caption;
+    dlg.showModal();
+  };
+
+  window.openLegalModal = (type) => {
+    const dlg = document.getElementById('legalDialog');
+    const title = document.getElementById('legalTitle');
+    const body = document.getElementById('legalBody');
+    if (type === 'privacy') {
+      title.textContent = 'Políticas de Privacidad (/politicas-de-privacidad)';
+      body.textContent = 'Especialidades Ópticas Doctor Visión C.A. (RIF J-50268657-6) resguarda los datos ingresados para citas, inscripción a jornadas y soporte vía WhatsApp Business (Make.com / Meta). Retención: citas 1 año, soporte 6 meses. Servicio de bot dirigido a mayores de 18 años.';
+    } else {
+      title.textContent = 'Condiciones de Servicio (/condiciones-de-servicio)';
+      body.textContent = 'La inscripción a las jornadas visuales es gratuita. Los precios de lentes completos (examen computarizado, montura, cristales, estuche y paño) parten desde $40 USD en jornadas itinerantes (o según fórmula y diseño de cristales), anclados a la tasa oficial BCV del día. Ley aplicable: República Bolivariana de Venezuela.';
+    }
+    dlg.showModal();
+  };
+
+  // 8. Conditional Contact Lens Warning + Form Validation (:user-invalid + ARIA Sync)
+  const usaLentesSelect = document.getElementById('regUsaLentes');
+  const contactLensNotice = document.getElementById('contactLensNotice');
+  if (usaLentesSelect && contactLensNotice) {
+    usaLentesSelect.addEventListener('change', () => {
+      contactLensNotice.hidden = usaLentesSelect.value !== 'Sí';
+    });
+  }
+
+  const announcer = document.createElement('div');
+  announcer.setAttribute('aria-live', 'polite');
+  announcer.classList.add('visually-hidden');
+  document.body.append(announcer);
+  let announceTimer;
+
+  const linkError = (el, shown) => {
+    const errorId = el.dataset.error;
+    if (!errorId) return;
+    const ids = (el.getAttribute('aria-describedby') || '').split(/\s+/).filter((id) => id && id !== errorId);
+    if (shown) ids.push(errorId);
+    if (ids.length) el.setAttribute('aria-describedby', ids.join(' '));
+    else el.removeAttribute('aria-describedby');
+  };
+
+  const syncAria = (el, announce = false) => {
+    if (!el.matches?.('input, select, textarea')) return;
+    const supportsUserInvalid = CSS.supports('selector(:user-invalid)');
+    const invalid = supportsUserInvalid ? el.matches(':user-invalid') : el.classList.contains('user-invalid-fallback');
+    if (invalid) {
+      el.setAttribute('aria-invalid', 'true');
+      linkError(el, true);
+      if (announce) {
+        const err = document.getElementById(el.dataset.error);
+        if (err) {
+          clearTimeout(announceTimer);
+          announceTimer = setTimeout(() => { announcer.textContent = err.textContent.trim(); }, 350);
+        }
+      }
+    } else {
+      el.setAttribute('aria-invalid', 'false');
+      linkError(el, false);
+    }
+  };
+
+  const regForm = document.getElementById('regForm');
+  if (regForm) {
+    if (!CSS.supports('selector(:user-invalid)')) {
+      const dirty = new WeakMap();
+      const handleFallback = (e) => {
+        const input = e.target;
+        if (!input.checkValidity) return;
+        if (e.type === 'invalid') dirty.set(input, true);
+        if (e.type === 'blur' || dirty.get(input)) {
+          const ok = input.validity.valid;
+          input.classList.toggle('user-invalid-fallback', !ok);
+          input.classList.toggle('user-valid-fallback', ok);
+        }
+      };
+      regForm.addEventListener('blur', handleFallback, true);
+      regForm.addEventListener('input', handleFallback);
+      regForm.addEventListener('invalid', handleFallback, true);
+    }
+
+    regForm.querySelectorAll('input, select').forEach((el) => el.setAttribute('aria-invalid', 'false'));
+    regForm.addEventListener('blur', (e) => syncAria(e.target, true), true);
+    regForm.addEventListener('input', (e) => syncAria(e.target, false));
+    regForm.addEventListener('change', (e) => syncAria(e.target, true), true);
+    regForm.addEventListener('invalid', (e) => syncAria(e.target, false), true);
+
+    regForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const nombre = document.getElementById('regNombre').value.trim();
+      const apellido = document.getElementById('regApellido').value.trim();
+      const cedula = document.getElementById('regCedula').value.trim();
+      const tel = document.getElementById('regTelefono').value.trim();
+      const jornada = document.getElementById('regJornada').value;
+      const borrosa = document.getElementById('regBorrosa').value;
+      const asistencia = document.getElementById('regAsistencia').value;
+
+      const msg = encodeURIComponent(
+        `¡Hola Duly! Quiero confirmar mi inscripción gratuita en Doctor Visión:\n` +
+        `• Paciente: ${nombre} ${apellido} (C.I. ${cedula})\n` +
+        `• Teléfono: ${tel}\n` +
+        `• Jornada / Sede: ${jornada}\n` +
+        `• Asistencia: ${asistencia}\n` +
+        `• Visión borrosa/doble: ${borrosa}`
+      );
+
+      document.getElementById('regSuccess').hidden = false;
+      document.getElementById('waConfirmLink').href = `https://wa.me/584121266365?text=${msg}`;
+      document.getElementById('regSuccess').scrollIntoView({ behavior: prefersNoMotion ? 'smooth' : 'auto', block: 'nearest' });
+    });
+  }
+
+  renderJornadasTable();
+
+  // 9. Smooth Spring Pointer Tilt on Duly Studio (desktop fine pointer only)
+  const stageCard = document.querySelector('.duly-stage-card');
+  if (stageCard && prefersNoMotion && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    let targetX = 0, targetY = 0, curX = 0, curY = 0, rafId = null;
+    const tick = () => {
+      curX += (targetX - curX) * 0.12;
+      curY += (targetY - curY) * 0.12;
+      stageCard.style.transform = `perspective(1000px) rotateX(${curY.toFixed(2)}deg) rotateY(${curX.toFixed(2)}deg)`;
+      if (Math.abs(targetX - curX) > 0.02 || Math.abs(targetY - curY) > 0.02) {
+        rafId = requestAnimationFrame(tick);
+      } else {
+        rafId = null;
+      }
+    };
+    stageCard.addEventListener('pointermove', (e) => {
+      const r = stageCard.getBoundingClientRect();
+      targetX = ((e.clientX - r.left) / r.width - 0.5) * 5;
+      targetY = ((e.clientY - r.top) / r.height - 0.5) * -5;
+      if (!rafId) rafId = requestAnimationFrame(tick);
+    });
+    stageCard.addEventListener('pointerleave', () => {
+      targetX = 0;
+      targetY = 0;
+      if (!rafId) rafId = requestAnimationFrame(tick);
+    });
+  }
+})();
+
+</script>
+</body>
+
+</html>

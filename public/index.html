@@ -7,8 +7,8 @@
     content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content" />
   <title>Doctor Visión | Óptica y Jornadas Visuales en Venezuela — Con Duly</title>
   <meta name="description"
-    content="Especialidades Ópticas Doctor Visión C.A. en Valera (C.C. Caravaggio) y jornadas visuales en más de 10 estados de Venezuela. Inscripción gratuita; lentes completos desde $40." />
-  <meta name="theme-color" content="#F2F3F5" />
+    content="Atención optométrica en Valera y jornadas visuales en Venezuela. Consulta servicios, precios publicados y la próxima programación de Doctor Visión." />
+  <meta name="theme-color" content="#F7F6F0" />
   <link rel="icon" type="image/png" href="assets/site/icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -18,6 +18,7 @@
 </head>
 
 <body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
   <header class="site-header" id="siteHeader">
@@ -27,9 +28,9 @@
       </a>
 
       <nav class="nav-links" aria-label="Navegación principal">
-        <a href="#duly">Conoce a Duly</a>
+        <a href="#duly">Nosotros</a>
         <a href="#proceso">Cómo funciona</a>
-        <a href="#jornadas">Jornadas 2026</a>
+        <a href="#jornadas">Calendario</a>
         <a href="#servicios">Servicios</a>
         <a href="#patologias">Patologías</a>
         <a href="#galeria">Galería</a>
@@ -40,7 +41,7 @@
       <div class="header-actions">
         <a href="https://wa.me/584121266365" target="_blank" rel="noopener"
           class="btn btn-outline header-wa-btn">WhatsApp</a>
-        <a href="#inscripcion" class="btn btn-primary header-cta-btn">Inscribirse gratis</a>
+        <a href="#inscripcion" class="btn btn-primary header-cta-btn">Solicitar atención</a>
         <button type="button" class="mobile-menu-btn" aria-label="Abrir menú"
           onclick="document.getElementById('mobileMenuDialog').showModal()">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
@@ -52,14 +53,13 @@
     </div>
   </header>
 
-  <main id="inicio">
+  <main id="contenido" tabindex="-1">
     <!-- HERO: EL CONSULTORIO DE DULY -->
-    <section class="hero">
+    <section class="hero" id="inicio">
       <div class="container hero-grid">
         <div class="hero-copy hero-stagger">
           <div class="location-line">
-            <span class="duly-bars" aria-hidden="true"><span class="duly-bar-blue"></span><span
-                class="duly-bar-green"></span></span>
+            <span class="brand-rule" aria-hidden="true"></span>
             <span>C.C. Caravaggio, Valera · Jornadas en +10 estados</span>
           </div>
 
@@ -73,20 +73,13 @@
           </p>
 
           <div class="duly-speech">
-            <div class="duly-speech-mark" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z" />
-                <circle cx="12" cy="12" r="3" />
-              </svg>
-            </div>
-            <p>“¡Hola! Soy Duly. Respira: revisarte la vista dura entre 15 y 25 minutos y no duele. Yo te acompaño.”</p>
+            <p>Pregúntale a Duly en el chat: te orienta sobre jornadas, servicios, horarios y datos publicados por Doctor Visión.</p>
           </div>
 
           <div class="hero-ctas">
-            <a href="#inscripcion" class="btn btn-primary">Inscribirse gratis en jornada</a>
-            <a href="https://wa.me/584121266365" target="_blank" rel="noopener" class="btn btn-green">Agendar por
-              WhatsApp</a>
-            <a href="#jornadas" class="btn btn-outline">Ver fechas 2026</a>
+            <a href="#jornadas" class="btn btn-primary">Ver calendario</a>
+            <a href="https://wa.me/584121266365?text=Hola%2C%20quiero%20consultar%20las%20pr%C3%B3ximas%20fechas%20de%20Doctor%20Visi%C3%B3n." target="_blank" rel="noopener" class="btn btn-green">Consultar próximas fechas</a>
+            <a href="#servicios" class="btn btn-outline">Explorar servicios</a>
           </div>
 
           <dl class="clinic-specs tabular" aria-label="Trayectoria de Doctor Visión">
@@ -109,110 +102,66 @@
           </dl>
         </div>
 
-        <!-- ESTUDIO OPTOMÉTRICO INTERACTIVO DE DULY -->
-        <aside class="studio-instrument hero-card-enter" aria-label="Estudio optométrico interactivo de Duly">
-          <div class="studio-header">
-            <div class="studio-brand-meta">
-              <span class="duly-bars" aria-hidden="true"><span class="duly-bar-blue"></span><span
-                  class="duly-bar-green"></span></span>
-              <span class="studio-code tabular">CONSULTORIO · DULY 3D</span>
+        <!-- Duly participa aquí como asistente conversacional, no como mascota decorativa -->
+        <aside class="duly-chat-panel is-hero hero-card-enter" id="dulyChatPanel" aria-labelledby="dulyChatTitle">
+          <header class="duly-chat-header">
+            <div class="duly-chat-avatar-stage is-ready" id="dulyChatAvatarStage" data-state="greeting">
+              <img class="duly-chat-avatar" id="dulyChatAvatar" src="assets/web/duly-pose-2.webp" fetchpriority="high"
+                alt="Duly saluda con la mano" />
+              <video class="duly-chat-avatar-video" id="dulyChatVideo"
+                src="assets/duly/video/duly-exam-1.mp4" poster="assets/web/duly-pose-2.webp" preload="none"
+                playsinline muted aria-hidden="true"
+                hidden></video>
             </div>
-
-            <div class="stage-mode-tabs" role="tablist" aria-label="Modo del consultorio">
-              <button type="button" id="tabStudioDuly" class="stage-tab" role="tab" aria-selected="true"
-                onclick="setStudioMode('duly', this)">Duly</button>
-              <button type="button" id="tabStudioSnellen" class="stage-tab" role="tab" aria-selected="false"
-                onclick="setStudioMode('snellen', this)">Cartilla Snellen</button>
-              <button type="button" id="tabStudioVideo" class="stage-tab" role="tab" aria-selected="false"
-                onclick="setStudioMode('video', this)">En consulta</button>
+            <div class="duly-chat-heading">
+              <strong id="dulyChatTitle">Duly · Asistente virtual</strong>
+              <span class="duly-chat-presence"><i aria-hidden="true"></i><span id="dulyChatStatus" aria-live="polite">Lista para ayudarte</span></span>
             </div>
+          </header>
+          <div class="duly-chat-messages" id="dulyChatMessages" role="log" aria-live="polite" aria-relevant="additions">
+            <div class="duly-chat-bubble is-bot">¡Hola! Soy Duly. Te puedo orientar sobre jornadas e inscripción, exámenes, monturas y precios, pagos, entrega y la sede de Valera. ¿Qué necesitas saber?</div>
           </div>
-
-          <div class="studio-viewport">
-            <img id="dulyHeroImg" src="assets/web/duly-pose-2.webp" fetchpriority="high"
-              alt="Duly saludando con una sonrisa y sus lentes azules" />
-
-            <video id="dulyHeroVideo" src="assets/duly/video/duly-exam-1.mp4" playsinline muted loop controls hidden
-              aria-label="Video de Duly examinando la vista"></video>
-
-            <div class="snellen-panel" id="snellenPanel" hidden>
-              <div class="snellen-top">
-                <span>CARTILLA SNELLEN · PRUEBA RÁPIDA</span>
-                <span class="snellen-rx tabular" id="snellenDiopterBadge">0.00 D · 20/20</span>
-              </div>
-
-              <div class="snellen-chart" id="snellenChart">
-                <div class="snellen-row r1">E</div>
-                <div class="snellen-row r2">F P</div>
-                <div class="snellen-row r3">T O Z</div>
-                <div class="snellen-row r4">L P E D · C.C. CARAVAGGIO</div>
-                <div class="snellen-row r5">P E C F D · DOCTOR VISIÓN</div>
-              </div>
-
-              <div class="snellen-dial-box">
-                <div class="snellen-slider-row">
-                  <label for="snellenDialInput">Simulador óptico de desenfoque</label>
-                  <input type="range" id="snellenDialInput" min="0" max="4" step="0.1" value="0"
-                    oninput="setSnellenBlur(this.value)" />
-                </div>
-                <div class="snellen-controls" role="group" aria-label="Simular condiciones visuales">
-                  <button type="button" class="snellen-btn" aria-pressed="true"
-                    onclick="setSnellen('normal', this)">20/20</button>
-                  <button type="button" class="snellen-btn" aria-pressed="false"
-                    onclick="setSnellen('miopia', this)">Miopía</button>
-                  <button type="button" class="snellen-btn" aria-pressed="false"
-                    onclick="setSnellen('astigmatismo', this)">Astigmatismo</button>
-                  <button type="button" class="snellen-btn" aria-pressed="false"
-                    onclick="setSnellen('presbicia', this)">Presbicia</button>
-                </div>
-                <p id="snellenNote" class="snellen-note">Visión 20/20: enfoque nítido a distancia y de cerca.</p>
-              </div>
+          <section class="duly-chat-suggestions" aria-label="Preguntas para Duly">
+            <div class="duly-chat-suggestions-head"><span>Prueba con una pregunta</span></div>
+            <div class="duly-chat-quick-replies">
+              <button type="button" data-duly-question="¿Cuáles son las jornadas activas?">Jornadas</button>
+              <button type="button" data-duly-question="¿Qué incluye el examen visual?">Examen visual</button>
+              <button type="button" data-duly-question="¿Cuánto cuestan los lentes en la sede?">Precios</button>
+              <button type="button" data-duly-question="¿Qué formas de pago aceptan?">Pagos</button>
+              <button type="button" class="duly-questions-toggle" id="dulyQuestionsToggle" aria-expanded="false" aria-controls="dulyQuestionBank">Más preguntas +</button>
             </div>
-          </div>
-
-          <div class="duly-pose-strip" role="group" aria-label="Cambiar escena de Duly">
-            <button type="button" class="pose-chip" aria-pressed="true"
-              onclick="setDulyPose('saludo', this)">Saludo</button>
-            <button type="button" class="pose-chip" aria-pressed="false"
-              onclick="setDulyPose('montura', this)">Montura</button>
-            <button type="button" class="pose-chip" aria-pressed="false"
-              onclick="setDulyPose('oftalmo', this)">Oftalmoscopio</button>
-            <button type="button" class="pose-chip" aria-pressed="false"
-              onclick="setDulyPose('linterna', this)">Linterna</button>
-            <button type="button" class="pose-chip" aria-pressed="false"
-              onclick="setDulyPose('limpieza', this)">Cuidado</button>
-          </div>
-
-          <div class="studio-caption">
-            <span class="caption-indicator" aria-hidden="true"></span>
-            <span id="dulyHeroCaption">“¡Hola! Soy Duly. ¿Hace cuánto no te revisas la vista?”</span>
-          </div>
+            <div class="duly-chat-question-bank" id="dulyQuestionBank" hidden>
+              <button type="button" data-duly-question="¿Necesito cita previa?">¿Necesito cita?</button>
+              <button type="button" data-duly-question="¿Cuánto tarda el examen visual?">Duración del examen</button>
+              <button type="button" data-duly-question="¿Qué incluye el precio de lentes completos desde 40 dólares?">¿Qué incluye desde $40?</button>
+              <button type="button" data-duly-question="¿Puedo pagar con Cashea o plan de apartado?">Cashea y apartado</button>
+              <button type="button" data-duly-question="¿Cuánto tardan en entregar los lentes?">Tiempo de entrega</button>
+              <button type="button" data-duly-question="¿Atienden a niños y adultos mayores?">Edades de atención</button>
+              <button type="button" data-duly-question="¿Dónde queda la sede de Valera?">Ubicación</button>
+              <button type="button" data-duly-question="¿Qué problemas visuales atienden?">Condiciones visuales</button>
+              <button type="button" data-duly-question="¿Adaptan lentes de contacto?">Lentes de contacto</button>
+              <button type="button" data-duly-question="¿A qué hora atienden en Valera?">Horario de sede</button>
+              <button type="button" data-duly-question="¿Hay garantía en monturas y cristales?">Garantía</button>
+            </div>
+          </section>
+          <form class="duly-chat-form" id="dulyChatForm">
+            <label class="visually-hidden" for="dulyChatInput">Escribe tu pregunta para Duly</label>
+            <input id="dulyChatInput" name="pregunta" type="text" maxlength="500" autocomplete="off"
+              placeholder="Escribe tu pregunta…" required />
+            <button type="submit" aria-label="Enviar pregunta">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+            </button>
+          </form>
+          <p class="duly-chat-note">Duly responde con la información publicada por Doctor Visión.</p>
         </aside>
       </div>
     </section>
 
-    <!-- CONOCE A DULY Y PROPUESTA DE VALOR -->
+        <!-- CONOCE A DOCTOR VISIÓN Y PROPUESTA DE VALOR -->
     <section id="duly" class="section section-charcoal">
       <div class="container story-grid">
         <div class="story-media-col">
-          <div class="media-frame">
-            <video id="storyVideo" src="assets/duly/video/duly-exam-2.mp4" data-autoplay="true"
-              poster="assets/web/duly-opto-4.webp" playsinline controls muted preload="metadata"
-              aria-label="Duly en consulta optométrica"></video>
-          </div>
-
-          <div class="video-switcher" role="group" aria-label="Cambiar video de consulta">
-            <button type="button" class="state-chip video-switch-btn" aria-pressed="true"
-              onclick="switchStoryVideo('assets/duly/video/duly-exam-2.mp4', 'Duly en revisión cercana con linterna y oftalmoscopio.', this)">
-              Revisión cercana
-            </button>
-            <button type="button" class="state-chip video-switch-btn" aria-pressed="false"
-              onclick="switchStoryVideo('assets/duly/video/duly-exam-1.mp4', 'Duly te da la bienvenida y revisa tu fórmula paso a paso.', this)">
-              Examen en consulta
-            </button>
-          </div>
-          <p id="storyVideoCaption" class="media-caption">Duly en revisión cercana con linterna y oftalmoscopio.</p>
-
           <figure class="clinic-photo-pair">
             <img src="assets/web/about.webp" loading="lazy" decoding="async"
               alt="Especialista de Doctor Visión ajustando la montura de prueba durante una consulta real" />
@@ -222,8 +171,7 @@
 
         <div class="story-copy">
           <div class="section-kicker">
-            <span class="duly-bars" aria-hidden="true"><span class="duly-bar-blue"></span><span
-                class="duly-bar-green"></span></span>
+            <span class="brand-rule" aria-hidden="true"></span>
             <span>Nuestra esencia</span>
           </div>
           <h2>Que nadie deje de cuidar su vista por miedo o por olvido.</h2>
@@ -234,8 +182,7 @@
           </p>
           <p>
             Cuando <strong>Duley</strong> abrió la óptica en Valera, quiso que cada paciente se sintiera como en casa.
-            De ahí nace <strong>Duly</strong>: nuestro optometrista cercano que explica todo claro, sin tecnicismos y
-            sin presiones.
+            Esa vocación de explicar todo claro, sin tecnicismos ni presiones, guía la atención de nuestro equipo.
           </p>
 
           <ol class="pillars-ledger">
@@ -336,40 +283,19 @@
       <div class="container">
         <div class="section-head">
           <h2>Jornadas visuales en toda Venezuela</h2>
-          <p>La inscripción previa es gratuita. En cada jornada disfrutas de examen computarizado, asesoría y lentes
-            completos todo incluido.</p>
+          <p>Consulta el calendario histórico de 2026. Las nuevas fechas se publicarán aquí cuando estén confirmadas; no mostramos jornadas pasadas como si aún estuvieran activas.</p>
         </div>
 
-        <!-- 2 Jornadas Activas -->
-        <div class="active-jornadas-grid">
-          <article class="jornada-spotlight is-cobalt">
-            <div>
-              <span class="jornada-badge-live">Jornada activa · 30/11 – 01/12</span>
-              <h3>El Vigía, Mérida — Escuela Grupo Tovar</h3>
-              <p>Horario de atención: 8:00 am – 6:00 pm. Inscripción gratuita; servicio completo desde $40 con inicial
-                mínima de $25.</p>
-            </div>
-            <div>
-              <button type="button" class="btn btn-green"
-                onclick="selectJornadaAndScroll('El Vigía, Mérida — Escuela Grupo Tovar')">Inscribirme en El
-                Vigía</button>
-            </div>
-          </article>
-
-          <article class="jornada-spotlight is-charcoal">
-            <div>
-              <span class="jornada-badge-live">Jornada activa · 27/11 – 28/11</span>
-              <h3>Boconó, Trujillo — Trapiche de los Clavos</h3>
-              <p>Atención para toda la comunidad. Consulta exonerada con la compra de tus lentes; opciones con Cashea y
-                plan de apartado.</p>
-            </div>
-            <div>
-              <button type="button" class="btn btn-green"
-                onclick="selectJornadaAndScroll('Boconó, Trujillo — Trapiche de los Clavos')">Inscribirme en
-                Boconó</button>
-            </div>
-          </article>
+        <div class="no-upcoming-jornadas" id="upcomingJornadasNotice" role="status">
+          <span class="calendar-eyebrow">Próxima programación</span>
+          <h3>No hay nuevas fechas publicadas por ahora</h3>
+          <p>Escríbenos para consultar próximas jornadas o solicitar atención en la sede de Valera. También puedes proponer una jornada para tu comunidad, empresa o institución.</p>
+          <div class="calendar-actions">
+            <a class="btn btn-primary" href="https://wa.me/584121266365?text=Hola%2C%20quiero%20consultar%20la%20pr%C3%B3xima%20fecha%20de%20jornada%20visual." target="_blank" rel="noopener">Consultar por WhatsApp</a>
+            <a class="btn btn-outline" href="#inscripcion">Solicitar atención</a>
+          </div>
         </div>
+        <div class="active-jornadas-grid" id="activeJornadasGrid" hidden></div>
 
         <!-- Ledger de Condiciones Transparentes -->
         <dl class="conditions-ledger">
@@ -395,7 +321,7 @@
         <!-- Cashea y Formas de Pago -->
         <div class="cashea-row">
           <div class="cashea-brand">
-            <img src="assets/site/cashea.png" alt="Logo Cashea" />
+            <img src="assets/site/cashea.png" alt="Logo Cashea" loading="lazy" decoding="async" />
             <div>
               <strong>Cuotas sin intereses con Cashea y Plan de Apartado</strong>
               <span class='cashea-text'>También puedes optar por nuestro plan de apartado personalizado (pago máximo en
@@ -412,15 +338,18 @@
           </div>
         </div>
 
-        <!-- Explorador Completo de las 27 Jornadas 2026 -->
-        <search class="jornadas-controls" aria-label="Filtrar jornadas 2026">
+        <!-- Historial público de jornadas 2026 -->
+        <div class="calendar-history-heading">
+          <h3>Historial de jornadas 2026</h3>
+          <p>Las fechas vencidas se identifican automáticamente como realizadas.</p>
+        </div>
+        <search class="jornadas-controls" aria-label="Filtrar el historial de jornadas">
           <div class="tabs-bar" role="group" aria-label="Filtrar por estatus">
-            <button type="button" class="filter-tab" aria-pressed="true" onclick="setStatusFilter('all', this)">Todas
-              (27)</button>
+            <button type="button" class="filter-tab" data-filter="all" aria-pressed="true" onclick="setStatusFilter('all', this)">Todas (27)</button>
             <button type="button" class="filter-tab" aria-pressed="false"
-              onclick="setStatusFilter('Activa', this)">Activas (2)</button>
+              data-filter="Activa" onclick="setStatusFilter('Activa', this)">Con fecha futura (0)</button>
             <button type="button" class="filter-tab" aria-pressed="false"
-              onclick="setStatusFilter('Realizada', this)">Realizadas (25)</button>
+              data-filter="Realizada" onclick="setStatusFilter('Realizada', this)">Históricas (27)</button>
           </div>
 
           <div class="state-chips" role="group" aria-label="Filtrar por estado">
@@ -447,7 +376,7 @@
           <table class="jornadas-table">
             <thead>
               <tr>
-                <th>Fechas (2026)</th>
+                <th>Fecha</th>
                 <th>Jornada / Sede</th>
                 <th>Estado</th>
                 <th>Estatus</th>
@@ -460,13 +389,13 @@
 
         <div class="table-more-wrap">
           <button type="button" id="toggleMoreJornadasBtn" class="btn btn-outline" onclick="toggleShowAllJornadas()">Ver
-            las 27 jornadas de 2026</button>
+            el historial completo de 2026</button>
         </div>
       </div>
     </section>
 
     <!-- MARQUEE DE INSTITUCIONES -->
-    <section class="logos-band" aria-label="Instituciones y empresas atendidas">
+      <section class="logos-band" aria-hidden="true">
       <div class="logos-track">
         <div class="logos-group">
           <span>Comunidades</span><span>Turboven</span><span>ESSERCA</span><span>UNELLEZ</span>
@@ -500,7 +429,7 @@
               <p>Campañas en más de 10 estados con charlas educativas, diagnóstico computarizado y adquisición de lentes
                 completos para comunidades, empresas e instituciones.</p>
             </div>
-            <a href="#jornadas" class="btn btn-green">Ver calendario 2026</a>
+            <a href="#jornadas" class="btn btn-green">Ver calendario</a>
           </article>
 
           <article class="service-card">
@@ -749,18 +678,10 @@
 
         <div id="equipo" class="team-band">
           <div class="team-band-head">
-            <h3>Equipo clínico y anfitrión</h3>
-            <p>Especialistas en optometría y oftalmología junto a Duly.</p>
+            <h3>Equipo de atención</h3>
+            <p>Atención profesional en optometría y oftalmología, con orientación clara en cada paso.</p>
           </div>
           <div class="team-grid">
-            <article class="team-card">
-              <div class="team-duly-badge">
-                <img src="assets/web/duly-2d.webp" loading="lazy" decoding="async"
-                  alt="Ilustración oficial 2D de Duly" />
-              </div>
-              <h4>Duly</h4>
-              <p>Anfitrión oficial · Orientación cercana y acompañamiento sin miedos</p>
-            </article>
             <article class="team-card">
               <div class="team-avatar" style="--a: var(--dv-blue);">OP</div>
               <h4>Optometrista de sede</h4>
@@ -776,24 +697,21 @@
       </div>
     </section>
 
-    <!-- PREGUNTAS FRECUENTES (7 REALES) -->
+    <!-- PREGUNTAS FRECUENTES BASADAS EN EL CONTENIDO PUBLICADO -->
     <section id="faq" class="section section-paper">
       <div class="container">
         <div class="section-head">
           <h2>Preguntas frecuentes</h2>
-          <p>Respuestas claras sobre citas, tiempos de entrega, edades de atención y garantía.</p>
+          <p>Respuestas claras sobre jornadas, examen visual, monturas, precios, pagos, sede, entrega y garantía.</p>
         </div>
 
         <div class="faq-layout">
           <aside class="duly-faq-card">
-            <div class="duly-faq-frame">
-              <img src="assets/web/duly-expr-2.webp" loading="lazy" decoding="async"
-                alt="Duly con expresión pensativa respondiendo preguntas frecuentes" />
-            </div>
-            <div class="duly-bars" aria-hidden="true"><span class="duly-bar-blue"></span><span
-                class="duly-bar-green"></span></div>
-            <p>“Duly sabe mucho, pero nunca te hace sentir que sabes poco. Si tienes otra duda, escríbenos directo por
-              WhatsApp.”</p>
+            <span class="brand-rule" aria-hidden="true"></span>
+            <h3>¿Te quedó alguna duda?</h3>
+            <p>Escribe tu pregunta directamente en el chat de Duly. El asistente consulta la información publicada en
+              esta página y te orienta con los datos disponibles.</p>
+            <button type="button" class="btn btn-primary" onclick="focusDulyChat()">Preguntarle a Duly</button>
           </aside>
 
           <div class="faq-list">
@@ -812,8 +730,7 @@
             </details>
             <details class="faq-item">
               <summary>¿En qué estados trabajan? <span aria-hidden="true">+</span></summary>
-              <p>En más de 10 estados de Venezuela, con jornadas visibles en Trujillo, Mérida, Falcón, Cojedes y Aragua
-                durante 2026.</p>
+              <p>Doctor Visión indica que realiza jornadas en más de 10 estados. El historial de 2026 muestra actividades en Trujillo, Mérida, Falcón, Cojedes y Aragua; consulta por WhatsApp las próximas fechas confirmadas.</p>
             </details>
             <details class="faq-item">
               <summary>¿En cuánto tiempo entregan los lentes? <span aria-hidden="true">+</span></summary>
@@ -828,6 +745,50 @@
               <summary>¿Ofrecen garantía? <span aria-hidden="true">+</span></summary>
               <p>Sí, ofrecemos garantía en monturas y cristales.</p>
             </details>
+            <details class="faq-item">
+              <summary>¿Qué revisan durante el examen visual? <span aria-hidden="true">+</span></summary>
+              <p>Se realiza un examen computarizado, refracción objetiva y subjetiva, descarte de patologías del globo ocular y una charla preventiva. El proceso toma entre 15 y 25 minutos.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿Qué incluye el paquete de lentes completos en jornada? <span aria-hidden="true">+</span></summary>
+              <p>Desde $40 incluye examen visual, montura, cristales, estuche y paño de microfibra. La recomendación y el diseño de los cristales dependen de la fórmula visual.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿Cuánto cuestan los lentes en la sede de Valera? <span aria-hidden="true">+</span></summary>
+              <p>La página indica precios desde $25 para visión sencilla, $35 para bifocales y $40 para multifocales. Los precios pueden depender de la fórmula y el diseño de los cristales.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿Qué métodos de pago aceptan? <span aria-hidden="true">+</span></summary>
+              <p>Efectivo, Pago Móvil, Zelle, transferencia bancaria, punto de venta y cuotas sin intereses con Cashea. También está disponible un plan de apartado personalizado.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿Puedo pagar por partes o usar Cashea? <span aria-hidden="true">+</span></summary>
+              <p>Sí. La página ofrece cuotas sin intereses con Cashea y un plan de apartado de máximo 30 días continuos; la entrega se realiza al completar el pago. La inicial mínima publicada es desde $25, o el porcentaje equivalente según tu nivel en Cashea.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿Dónde queda la sede principal de Valera? <span aria-hidden="true">+</span></summary>
+              <p>Sector El Centro, Calle 8 entre Av. Bolívar y Av. 6, diagonal al antiguo Ridolfo, al lado del Edificio Arepaso el Pollo, Centro Comercial Caravaggio, Planta Baja, Local N.º 7, Valera, estado Trujillo.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿Cuál es el horario de la sede de Valera? <span aria-hidden="true">+</span></summary>
+              <p>Lunes a viernes de 8:00 am a 6:00 pm; sábados de 9:00 am a 1:00 pm; domingos cerrado. El horario publicado para las jornadas es de 8:00 am a 6:00 pm.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿Qué debo hacer si uso lentes de contacto? <span aria-hidden="true">+</span></summary>
+              <p>Retíralos el día anterior a asistir a tu examen en la jornada.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿Qué condiciones visuales atienden? <span aria-hidden="true">+</span></summary>
+              <p>La página ofrece orientación y descarte sobre miopía, hipermetropía, astigmatismo, presbicia y otras condiciones visuales, como ojo seco, cataratas, estrabismo y ambliopía. La evaluación profesional determina cada caso.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿Adaptan lentes de contacto? <span aria-hidden="true">+</span></summary>
+              <p>Sí. Se ofrece adaptación de lentes de contacto blandos y rígidos, con asesoría práctica sobre uso correcto, higiene y cuidado seguro.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿Cuándo me entregan mis lentes? <span aria-hidden="true">+</span></summary>
+              <p>El tiempo publicado es de 3 a 7 días hábiles según la fórmula. Casos especiales o pedidos Cashea pueden tardar entre 1 y 10 días hábiles.</p>
+            </details>
           </div>
         </div>
       </div>
@@ -837,50 +798,29 @@
     <section id="inscripcion" class="section section-charcoal">
       <div class="container reg-section-grid">
         <div class="form-card">
-          <div class="duly-bars" aria-hidden="true"><span class="duly-bar-blue"></span><span
-              class="duly-bar-green"></span></div>
-          <h2>Inscripción gratuita o cita</h2>
-          <p class="form-intro">Completa tus datos clínicos previos para agilizar tu atención en sede o en jornada.</p>
+          <span class="brand-rule" aria-hidden="true"></span>
+          <h2>Solicita atención o información</h2>
+          <p class="form-intro">Comparte solo tus datos de contacto. Prepararemos un mensaje para WhatsApp; tú lo revisas y decides si lo envías. Esta página no guarda la información del formulario.</p>
 
           <form id="regForm">
             <div class="form-grid">
               <div class="field col-span-2">
-                <label for="regJornada">Jornada o Sede</label>
+                <label for="regJornada">¿Qué necesitas?</label>
                 <select id="regJornada" name="jornada" required>
-                  <option value="El Vigía, Mérida — Escuela Grupo Tovar (30/11 – 01/12)">El Vigía, Mérida —
-                    Escuela Grupo Tovar (30/11 – 01/12 · Activa)</option>
-                  <option value="Boconó, Trujillo — Trapiche de los Clavos (27/11 – 28/11)">Boconó, Trujillo —
-                    Trapiche de los Clavos (27/11 – 28/11 · Activa)</option>
-                  <option value="Sede Principal Valera — C.C. Caravaggio, Local 7">Sede Principal Valera — C.C.
-                    Caravaggio, Local 7</option>
-                  <option value="Solicitar jornada para mi empresa o comunidad">Solicitar jornada para mi
-                    empresa o comunidad</option>
+                  <option value="" selected disabled>Selecciona una opción</option>
+                  <option value="Atención en la sede de Valera">Atención en la sede de Valera</option>
+                  <option value="Consultar próximas jornadas">Consultar próximas jornadas</option>
+                  <option value="Solicitar jornada para mi empresa o comunidad">Solicitar una jornada para mi comunidad, empresa o institución</option>
                 </select>
               </div>
 
-              <div class="field">
-                <label for="regNombre">Nombre</label>
-                <input type="text" id="regNombre" name="nombre" required autocomplete="given-name" enterkeyhint="next"
-                  data-error="errNombre" />
+              <div class="field col-span-2">
+                <label for="regNombre">Nombre y apellido</label>
+                <input type="text" id="regNombre" name="nombre" required autocomplete="name" enterkeyhint="next" data-error="errNombre" />
                 <div id="errNombre" class="error-msg">Ingresa tu nombre.</div>
               </div>
 
-              <div class="field">
-                <label for="regApellido">Apellido</label>
-                <input type="text" id="regApellido" name="apellido" required autocomplete="family-name"
-                  enterkeyhint="next" data-error="errApellido" />
-                <div id="errApellido" class="error-msg">Ingresa tu apellido.</div>
-              </div>
-
-              <div class="field">
-                <label for="regCedula">Cédula</label>
-                <input type="text" id="regCedula" name="cedula" required pattern="[VvEe]?[- ]?[0-9]{6,10}"
-                  autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next"
-                  data-error="errCedula" />
-                <div id="errCedula" class="error-msg">Ingresa una cédula válida (ej. 20123456).</div>
-              </div>
-
-              <div class="field">
+              <div class="field col-span-2">
                 <label for="regTelefono">Teléfono / WhatsApp</label>
                 <span id="hintTel" class="hint">Ejemplo: 0412-1266365</span>
                 <input type="tel" id="regTelefono" name="telefono" required autocomplete="tel"
@@ -889,99 +829,33 @@
               </div>
 
               <div class="field">
-                <label for="regSexo">Sexo</label>
-                <select id="regSexo" name="sexo" required>
-                  <option value="">Selecciona</option>
-                  <option>Femenino</option>
-                  <option>Masculino</option>
-                </select>
+                <label for="regDomicilio">Ciudad (opcional)</label>
+                <input type="text" id="regDomicilio" name="ciudad" autocomplete="address-level2" enterkeyhint="next" />
               </div>
 
               <div class="field">
-                <label for="regEdad">Edad</label>
-                <input type="number" id="regEdad" name="edad" min="1" max="120" inputmode="numeric" required
-                  enterkeyhint="next" data-error="errEdad" />
-                <div id="errEdad" class="error-msg">Indica tu edad (1 a 120).</div>
+                <label for="regCorreo">Correo (opcional)</label>
+                <input type="email" id="regCorreo" name="correo" autocomplete="email" inputmode="email" autocorrect="off" autocapitalize="none" spellcheck="false" />
               </div>
 
-              <div class="field">
-                <label for="regDomicilio">Domicilio / Ciudad</label>
-                <input type="text" id="regDomicilio" name="domicilio" required autocomplete="address-level2"
-                  enterkeyhint="next" data-error="errDomicilio" />
-                <div id="errDomicilio" class="error-msg">Indica tu dirección o ciudad.</div>
+              <div class="field col-span-2">
+                <label for="regMotivo">Comentario (opcional)</label>
+                <textarea id="regMotivo" name="comentario" maxlength="500" rows="3" placeholder="Cuéntanos brevemente cómo podemos ayudarte."></textarea>
               </div>
 
-              <div class="field">
-                <label for="regCorreo">Correo electrónico</label>
-                <input type="email" id="regCorreo" name="correo" required autocomplete="email" inputmode="email"
-                  autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next"
-                  data-error="errCorreo" />
-                <div id="errCorreo" class="error-msg">Ingresa un correo con formato usuario@dominio.com.</div>
-              </div>
-
-              <div class="field">
-                <label for="regBorrosa">¿Visión borrosa o doble?</label>
-                <select id="regBorrosa" name="borrosa">
-                  <option>No</option>
-                  <option>Sí</option>
-                </select>
-              </div>
-
-              <div class="field">
-                <label for="regSequedad">¿Sequedad o ardor en los ojos?</label>
-                <select id="regSequedad" name="sequedad">
-                  <option>No</option>
-                  <option>Sí</option>
-                </select>
-              </div>
-
-              <div class="field">
-                <label for="regDolor">¿Dolor de cabeza recurrente?</label>
-                <select id="regDolor" name="dolor">
-                  <option>No</option>
-                  <option>Sí</option>
-                </select>
-              </div>
-
-              <div class="field">
-                <label for="regPantallas">Tiempo frente a pantallas</label>
-                <select id="regPantallas" name="pantallas">
-                  <option>Menos de 2 horas</option>
-                  <option>2 – 4 horas</option>
-                  <option>Más de 4 horas</option>
-                </select>
-              </div>
-
-              <div class="field">
-                <label for="regUsaLentes">¿Usa lentes o lentes de contacto?</label>
-                <select id="regUsaLentes" name="usaLentes">
-                  <option>No</option>
-                  <option>Sí</option>
-                </select>
-              </div>
-
-              <div class="field">
-                <label for="regAsistencia">Asistencia a la jornada</label>
-                <select id="regAsistencia" name="asistencia">
-                  <option>Sí</option>
-                  <option>No</option>
-                </select>
-              </div>
-
-              <div class="col-span-2 contact-note" id="contactLensNotice" hidden>
-                Recordatorio importante: si usas lentes de contacto, debes retirártelos un día antes de asistir a tu
-                examen en la jornada.
-              </div>
+              <p class="col-span-2 form-privacy-note">
+                No incluyas información médica sensible en este formulario. Si necesitas comentar algo clínico, hazlo directamente con el equipo por un canal adecuado.
+              </p>
 
               <div class="col-span-2 form-submit-wrap">
-                <button type="submit" class="btn btn-primary form-submit-btn">Confirmar inscripción gratuita</button>
+                <button type="submit" class="btn btn-primary form-submit-btn">Continuar por WhatsApp</button>
               </div>
             </div>
           </form>
 
-          <div id="regSuccess" class="reg-success" hidden>
-            <strong>¡Listo! Tus datos quedaron pre-registrados.</strong>
-            <p>Envía tu ficha por WhatsApp para recibir confirmación inmediata de nuestro equipo.</p>
+          <div id="regSuccess" class="reg-success" role="status" aria-live="polite" hidden>
+            <strong>Tu solicitud está lista para revisar.</strong>
+            <p>Pulsa el botón para abrir WhatsApp con el mensaje preparado. Revísalo antes de enviarlo; esta página no lo envía ni lo almacena.</p>
             <a id="waConfirmLink" href="https://wa.me/584121266365" target="_blank" rel="noopener"
               class="btn btn-green">Enviar ficha por WhatsApp</a>
           </div>
@@ -1042,6 +916,15 @@
     </div>
   </footer>
 
+  <div class="duly-chat-widget" id="dulyChatWidget">
+    <button class="duly-chat-launcher" id="dulyChatLauncher" type="button"
+      aria-controls="dulyChatPanel" aria-label="Ir al chat con Duly">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/></svg>
+      <span>Pregúntale a Duly</span>
+    </button>
+  </div>
+
   <!-- Mobile Menu Dialog -->
   <dialog id="mobileMenuDialog" closedby="any" aria-label="Menú móvil">
     <div class="modal-head">
@@ -1050,16 +933,16 @@
         onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))" aria-label="Cerrar menú">✕</button>
     </div>
     <nav class="modal-body mobile-nav-list" aria-label="Navegación móvil">
-      <a href="#duly" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))">Conoce a Duly</a>
+      <a href="#duly" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))">Nosotros</a>
       <a href="#proceso" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))">Cómo funciona</a>
-      <a href="#jornadas" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))">Jornadas 2026</a>
+      <a href="#jornadas" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))">Calendario</a>
       <a href="#servicios" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))">Servicios</a>
       <a href="#patologias" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))">Patologías</a>
       <a href="#galeria" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))">Galería</a>
       <a href="#testimonios" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))">Testimonios</a>
       <a href="#faq" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))">Preguntas frecuentes</a>
       <a href="#inscripcion" onclick="closeTopLayer(document.getElementById('mobileMenuDialog'))"
-        class="btn btn-primary">Inscribirse gratis</a>
+        class="btn btn-primary">Solicitar atención</a>
     </nav>
   </dialog>
 
